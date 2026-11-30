@@ -26,7 +26,8 @@
     "guvercin_yuvasi_final.mp4",
     "harmonik_seri_final.mp4",
     "ic_teget_cember_final.mp4",
-    "iki_kare_farki_final.mp4"
+    "iki_kare_farki_final.mp4",
+    "integral_final.mp4"
   ],
   "history": [
     {
@@ -291,6 +292,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-11-29",
       "uploaded_at": "2026-11-29T18:08:35.195752+03:00"
+    },
+    {
+      "filename": "integral_final.mp4",
+      "title": "İntegral Gerçekte Nedir? Eğrinin Altındaki Alanı Dilimlemek",
+      "media_id": "17973417327195816",
+      "permalink": "https://www.instagram.com/reel/DgXsIjixFku/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-11-30",
+      "uploaded_at": "2026-11-30T18:08:25.082438+03:00"
     }
   ]
 }
