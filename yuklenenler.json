@@ -27,7 +27,8 @@
     "harmonik_seri_final.mp4",
     "ic_teget_cember_final.mp4",
     "iki_kare_farki_final.mp4",
-    "integral_final.mp4"
+    "integral_final.mp4",
+    "kirisler_dortgeni_final.mp4"
   ],
   "history": [
     {
@@ -302,6 +303,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-11-30",
       "uploaded_at": "2026-11-30T18:08:25.082438+03:00"
+    },
+    {
+      "filename": "kirisler_dortgeni_final.mp4",
+      "title": "Kirişler Dörtgeninde Karşılıklı Açılar Toplamı Neden 180 Derecedir?",
+      "media_id": "17972053338196762",
+      "permalink": "https://www.instagram.com/reel/DgaQzj2Smf9/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-01",
+      "uploaded_at": "2026-12-01T18:07:30.630961+03:00"
     }
   ]
 }
