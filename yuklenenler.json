@@ -28,7 +28,8 @@
     "ic_teget_cember_final.mp4",
     "iki_kare_farki_final.mp4",
     "integral_final.mp4",
-    "kirisler_dortgeni_final.mp4"
+    "kirisler_dortgeni_final.mp4",
+    "kosinus_teoremi_final.mp4"
   ],
   "history": [
     {
@@ -313,6 +314,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-01",
       "uploaded_at": "2026-12-01T18:07:30.630961+03:00"
+    },
+    {
+      "filename": "kosinus_teoremi_final.mp4",
+      "title": "Kosinüs Teoremi: Pisagor'un Tüm Üçgenlere Genelleştirilmesi",
+      "media_id": "18399401065200268",
+      "permalink": "https://www.instagram.com/reel/DgcuIQqqWvM/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-02",
+      "uploaded_at": "2026-12-02T17:02:05.802720+03:00"
     }
   ]
 }
