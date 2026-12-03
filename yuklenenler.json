@@ -29,7 +29,8 @@
     "iki_kare_farki_final.mp4",
     "integral_final.mp4",
     "kirisler_dortgeni_final.mp4",
-    "kosinus_teoremi_final.mp4"
+    "kosinus_teoremi_final.mp4",
+    "kure_yuzey_alani_final.mp4"
   ],
   "history": [
     {
@@ -324,6 +325,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-02",
       "uploaded_at": "2026-12-02T17:02:05.802720+03:00"
+    },
+    {
+      "filename": "kure_yuzey_alani_final.mp4",
+      "title": "Arşimet'in Başyapıtı: Kürenin Yüzey Alanı Neden 4πr²?",
+      "media_id": "18157548232547231",
+      "permalink": "https://www.instagram.com/reel/DgfbOXNT9DX/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-03",
+      "uploaded_at": "2026-12-03T18:14:38.640804+03:00"
     }
   ]
 }
