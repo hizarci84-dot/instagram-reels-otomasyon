@@ -30,7 +30,8 @@
     "integral_final.mp4",
     "kirisler_dortgeni_final.mp4",
     "kosinus_teoremi_final.mp4",
-    "kure_yuzey_alani_final.mp4"
+    "kure_yuzey_alani_final.mp4",
+    "logaritma_final.mp4"
   ],
   "history": [
     {
@@ -335,6 +336,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-03",
       "uploaded_at": "2026-12-03T18:14:38.640804+03:00"
+    },
+    {
+      "filename": "logaritma_final.mp4",
+      "title": "Logaritma Nedir? Çarpmayı Toplamaya Dönüştüren Güç",
+      "media_id": "18133561639890457",
+      "permalink": "https://www.instagram.com/reel/DgicInKhrVx/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-04",
+      "uploaded_at": "2026-12-04T22:20:13.176015+03:00"
     }
   ]
 }
