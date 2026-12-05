@@ -31,7 +31,8 @@
     "kirisler_dortgeni_final.mp4",
     "kosinus_teoremi_final.mp4",
     "kure_yuzey_alani_final.mp4",
-    "logaritma_final.mp4"
+    "logaritma_final.mp4",
+    "monty_hall_final.mp4"
   ],
   "history": [
     {
@@ -346,6 +347,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-04",
       "uploaded_at": "2026-12-04T22:20:13.176015+03:00"
+    },
+    {
+      "filename": "monty_hall_final.mp4",
+      "title": "Monty Hall Paradoksu: Kapıyı Değiştirmeli misin?",
+      "media_id": "18401100154163097",
+      "permalink": "https://www.instagram.com/reel/Dgk9yRwS4E6/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-05",
+      "uploaded_at": "2026-12-05T21:52:48.147736+03:00"
     }
   ]
 }
