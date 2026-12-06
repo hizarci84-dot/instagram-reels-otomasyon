@@ -32,7 +32,8 @@
     "kosinus_teoremi_final.mp4",
     "kure_yuzey_alani_final.mp4",
     "logaritma_final.mp4",
-    "monty_hall_final.mp4"
+    "monty_hall_final.mp4",
+    "oklid_bagintilari_final.mp4"
   ],
   "history": [
     {
@@ -357,6 +358,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-05",
       "uploaded_at": "2026-12-05T21:52:48.147736+03:00"
+    },
+    {
+      "filename": "oklid_bagintilari_final.mp4",
+      "title": "Dikten Dik İndirince Neden h² = p·k Olur? Öklid Bağıntıları",
+      "media_id": "18186246928438837",
+      "permalink": "https://www.instagram.com/reel/DgnJFeAMdJW/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-06",
+      "uploaded_at": "2026-12-06T18:10:21.119155+03:00"
     }
   ]
 }
