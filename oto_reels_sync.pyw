@@ -214,16 +214,17 @@ if __name__ == "__main__":
         sync_once()
         sys.exit(0)
 
-    # İlk açılışta hemen kontrol et
-    try:
-        sync_once()
-    except Exception:
-        pass
-
-    # Bilgisayar açık olduğu sürece her 10 dakikada bir yeni video var mı kontrol et
+    # Her döngüde güncel disk sürümünü (--once ile) çalıştırır;
+    # böylece SKIP_FILES veya kod güncellendiğinde eski bellek sürümü çakışma yaratmaz.
+    script_path = os.path.abspath(__file__)
     while True:
-        time.sleep(600)
         try:
-            sync_once()
+            subprocess.run(
+                [sys.executable, script_path, "--once"],
+                cwd=PROJECT_DIR,
+                capture_output=True,
+                creationflags=CREATE_NO_WINDOW,
+            )
         except Exception:
             pass
+        time.sleep(600)
