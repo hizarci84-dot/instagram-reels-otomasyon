@@ -27,6 +27,9 @@ SKIP_FILES = {
     "thales_teoremi_final.mp4",
     "pascal_fraktal_final.mp4",
     "final_ders_videosu.mp4",
+    "ari_petegi_altigen_final.mp4",
+    "ari_petegi_altigen_kadin.mp4",
+    "ari_petegi_altigen_atakan.mp4",
 }
 
 CREATE_NO_WINDOW = 0x08000000 if os.name == "nt" else 0
