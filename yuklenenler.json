@@ -33,7 +33,8 @@
     "kure_yuzey_alani_final.mp4",
     "logaritma_final.mp4",
     "monty_hall_final.mp4",
-    "oklid_bagintilari_final.mp4"
+    "oklid_bagintilari_final.mp4",
+    "parabol_final.mp4"
   ],
   "history": [
     {
@@ -368,6 +369,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-06",
       "uploaded_at": "2026-12-06T18:10:21.119155+03:00"
+    },
+    {
+      "filename": "parabol_final.mp4",
+      "title": "Doğadaki ve Fiziğin İçindeki Kusursuz Eğri: Parabol",
+      "media_id": "17959852311289889",
+      "permalink": "https://www.instagram.com/reel/DgqFJ14ohmn/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-07",
+      "uploaded_at": "2026-12-07T21:33:22.461865+03:00"
     }
   ]
 }
