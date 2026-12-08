@@ -34,7 +34,8 @@
     "logaritma_final.mp4",
     "monty_hall_final.mp4",
     "oklid_bagintilari_final.mp4",
-    "parabol_final.mp4"
+    "parabol_final.mp4",
+    "ari_petegi_altigen_mufit.mp4"
   ],
   "history": [
     {
@@ -379,6 +380,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-07",
       "uploaded_at": "2026-12-07T21:33:22.461865+03:00"
+    },
+    {
+      "filename": "ari_petegi_altigen_mufit.mp4",
+      "title": "Bal Arıları Neden Altıgen Petek Örer? Doğanın Geometri Sırrı",
+      "media_id": "17988904176120729",
+      "permalink": "https://www.instagram.com/reel/DgsR5RqCWXB/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-08",
+      "uploaded_at": "2026-12-08T18:03:39.844446+03:00"
     }
   ]
 }
