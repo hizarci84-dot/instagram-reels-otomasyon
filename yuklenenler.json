@@ -35,7 +35,8 @@
     "monty_hall_final.mp4",
     "oklid_bagintilari_final.mp4",
     "parabol_final.mp4",
-    "ari_petegi_altigen_mufit.mp4"
+    "ari_petegi_altigen_mufit.mp4",
+    "rogar_kapagi_geometri_mufit.mp4"
   ],
   "history": [
     {
@@ -390,6 +391,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-08",
       "uploaded_at": "2026-12-08T18:03:39.844446+03:00"
+    },
+    {
+      "filename": "rogar_kapagi_geometri_mufit.mp4",
+      "title": "Rögar Kapakları Neden Kare Değil de Hep Yuvarlaktır? (Reuleaux Üçgeni)",
+      "media_id": "17953118307068403",
+      "permalink": "https://www.instagram.com/reel/Dgv7KkRhh8D/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-09",
+      "uploaded_at": "2026-12-10T04:01:26.331119+03:00"
     }
   ]
 }
