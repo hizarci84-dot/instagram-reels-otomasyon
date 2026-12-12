@@ -37,7 +37,8 @@
     "parabol_final.mp4",
     "ari_petegi_altigen_mufit.mp4",
     "rogar_kapagi_geometri_mufit.mp4",
-    "sikloid_en_hizli_yol_mufit.mp4"
+    "sikloid_en_hizli_yol_mufit.mp4",
+    "ucak_kavisli_rota_mufit.mp4"
   ],
   "history": [
     {
@@ -412,6 +413,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-11",
       "uploaded_at": "2026-12-11T18:11:02.778677+03:00"
+    },
+    {
+      "filename": "ucak_kavisli_rota_mufit.mp4",
+      "title": "Uçaklar Neden Haritada Düz Çizgi Yerine Hep Kavisli Uçar? (Büyük Çember)",
+      "media_id": "18089703266551615",
+      "permalink": "https://www.instagram.com/reel/Dg2lL1zt38w/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-12",
+      "uploaded_at": "2026-12-12T18:04:29.981576+03:00"
     }
   ]
 }
