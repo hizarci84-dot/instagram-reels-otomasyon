@@ -402,6 +402,15 @@
     },
     {
       "order": 45,
+      "filename": "dort_renk_harita_mufit.mp4",
+      "title": "Dünyadaki Her Harita Neden Sadece 4 Renkle Boyanabilir? (Dört Renk Mucizesi)",
+      "topic": "Çizge Kuramı, Topoloji ve Günlük Hayat",
+      "summary": "Dünyada yüzlerce ülke, binlerce kıvrımlı sınır var. Komşu ülkeler farklı renk olsun derseniz kaç boya gerekir? 10 mu? Hayır, sadece 4! 2 renk 3 komşu birleşince çöker, 3 renk çevrelenen bir bölgede sıkışır; ama 4. renk olan altın sarısı her haritayı kurtarır — çünkü düz kağıtta 5 ülke asla birbirine tamamen dokunamaz! 1852'de başlayan ve 124 yıl sonra tarihte ilk kez bilgisayarla kanıtlanan bu sır; haritayı düz kağıt yerine ortası delik bir simide çizerseniz 7 renge çıkar, gerçek dünyada ise baz istasyonlarından okul sınav programlarına ve mikroçiplere kadar hayatı düzenler!",
+      "question": "Kalemi kağıdı alın ve komşu bölgeler çakışmadan 5 renk gerektiren bir harita çizmeyi deneyin! Sizce mümkün mü? Yorumlara yazın! 👇",
+      "hashtags": "#matematik #geometri #dörtrenkteoremi #harita #çizgekuramı #topoloji #bilim #günlükhayatvematematik #görselmatematik #mufithocailematematik #antalya"
+    },
+    {
+      "order": 46,
       "filename": "pascal_final.mp4",
       "title": "Pascal Üçgeninin İçindeki Gizli Desenler ve Sierpinski Fraktalı",
       "topic": "Kombinasyon ve Fraktallar",
@@ -410,7 +419,7 @@
       "hashtags": "#matematik #pascalüçgeni #binom #kombinasyon #fraktal #sierpinski #tytmatematik #aytmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 46,
+      "order": 47,
       "filename": "pisagor_final.mp4",
       "title": "Pisagor Teoremi ve Alanların Dansı: a² + b² Neden c² Eder?",
       "topic": "Geometri",
@@ -419,7 +428,7 @@
       "hashtags": "#matematik #geometri #pisagor #diküçgen #görselispat #tytgeometri #lgsmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 47,
+      "order": 48,
       "filename": "sinus_teoremi_final.mp4",
       "title": "Sinüs Teoremi: a/sin(A) Oranı Neden Çevrel Çemberin Çapına (2R) Eşittir?",
       "topic": "Trigonometri ve Geometri",
@@ -428,7 +437,7 @@
       "hashtags": "#matematik #sinüsteoremi #trigonometri #geometri #çevrelçember #aytmatematik #11sınıfmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 48,
+      "order": 49,
       "filename": "skaler_carpim_final.mp4",
       "title": "Vektörlerde Skaler (İç) Çarpım Gerçekte Neyi Ölçer?",
       "topic": "Vektörler ve Analitik Geometri",
@@ -437,7 +446,7 @@
       "hashtags": "#matematik #vektörler #skalerçarpım #analitikgeometri #fizik #aytmatematik #yksmatematik #görselmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 49,
+      "order": 50,
       "filename": "tek_sayilar_toplam_final.mp4",
       "title": "Ardışık Tek Sayıların Toplamı Neden Hep Tam Kare Çıkar? (1+3+5+... = n²)",
       "topic": "Sayılar ve Görsel İspat",
@@ -446,7 +455,7 @@
       "hashtags": "#matematik #teksayılar #tamkare #ardışıksayılar #görselispat #tytmatematik #lgsmatematik #sayılar #mufithocailematematik #antalya"
     },
     {
-      "order": 50,
+      "order": 51,
       "filename": "thales_final.mp4",
       "title": "Thales Piramitlerin Boyunu Sadece Gölgesiyle Nasıl Ölçtü?",
       "topic": "Geometri ve Benzerlik",
@@ -455,7 +464,7 @@
       "hashtags": "#matematik #geometri #thales #benzerlik #üçgenler #tytgeometri #lgsmatematik #matematiktarihi #mufithocailematematik #antalya"
     },
     {
-      "order": 51,
+      "order": 52,
       "filename": "turev_final.mp4",
       "title": "Türev Nedir? Anlık Değişim Oranı ve Teğetin Eğimi",
       "topic": "Kalkülüs ve Türev",
@@ -464,7 +473,7 @@
       "hashtags": "#matematik #türev #limit #kalkülüs #aytmatematik #12sınıfmatematik #yksmatematik #teğet #mufithocailematematik #antalya"
     },
     {
-      "order": 52,
+      "order": 53,
       "filename": "canli_matematik_final.mp4",
       "title": "Matematik Ezberlemek Değil, Düzeni Görebilmektir! (3-4-5 Üçgeni)",
       "topic": "Geometri",
@@ -473,7 +482,7 @@
       "hashtags": "#matematik #geometri #pisagor #görselmatematik #tytmatematik #lgsmatematik #eğitim #ispat #mufithocailematematik #antalya"
     },
     {
-      "order": 53,
+      "order": 54,
       "filename": "cemberde_kuvvet_final.mp4",
       "title": "Çemberde Kuvvet Teoremi: Teğet ve Kesenin Gizli Oranı",
       "topic": "Geometri",
@@ -482,7 +491,7 @@
       "hashtags": "#matematik #geometri #çemberdekuvvet #çember #tytgeometri #aytgeometri #yksmatematik #görselispat #mufithocailematematik #antalya"
     },
     {
-      "order": 54,
+      "order": 55,
       "filename": "zenon_paradoksu_final.mp4",
       "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
       "topic": "Analiz ve Sonsuz Seriler",
@@ -491,7 +500,7 @@
       "hashtags": "#matematik #zenonparadoksu #sonsuzluk #limit #diziler #paradoks #felsefe #aytmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 55,
+      "order": 56,
       "filename": "ramsey_teoremi_final.mp4",
       "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
       "topic": "Ayrık Matematik ve Kombinatorik",
