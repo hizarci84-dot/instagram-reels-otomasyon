@@ -39,7 +39,8 @@
     "rogar_kapagi_geometri_mufit.mp4",
     "sikloid_en_hizli_yol_mufit.mp4",
     "ucak_kavisli_rota_mufit.mp4",
-    "tren_viraj_koni_mufit.mp4"
+    "tren_viraj_koni_mufit.mp4",
+    "ucgen_en_guclu_sekil_mufit.mp4"
   ],
   "history": [
     {
@@ -434,6 +435,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-13",
       "uploaded_at": "2026-12-13T18:03:12.601280+03:00"
+    },
+    {
+      "filename": "ucgen_en_guclu_sekil_mufit.mp4",
+      "title": "Üçgenler Neden Dünyanın En Güçlü Şeklidir? (Eyfel Kulesi, Köprüler ve Bisikletin Sırrı)",
+      "media_id": "18116816024580822",
+      "permalink": "https://www.instagram.com/reel/Dg7u9Vuh3Hs/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-14",
+      "uploaded_at": "2026-12-14T18:05:41.820144+03:00"
     }
   ]
 }
