@@ -41,7 +41,8 @@
     "ucak_kavisli_rota_mufit.mp4",
     "tren_viraj_koni_mufit.mp4",
     "ucgen_en_guclu_sekil_mufit.mp4",
-    "dunya_ip_paradoksu_mufit.mp4"
+    "dunya_ip_paradoksu_mufit.mp4",
+    "kagit_42_katlama_ay_mufit.mp4"
   ],
   "history": [
     {
@@ -456,6 +457,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-16",
       "uploaded_at": "2026-12-16T20:33:52.386089+03:00"
+    },
+    {
+      "filename": "kagit_42_katlama_ay_mufit.mp4",
+      "title": "Bir Kağıdı 42 Kez Katlasanız Ay'a Ulaşır mısınız? (İkiye Katlama Mucizesi)",
+      "media_id": "18211854976374780",
+      "permalink": "https://www.instagram.com/reel/DhDo66DBs-E/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-17",
+      "uploaded_at": "2026-12-17T19:46:57.901699+03:00"
     }
   ]
 }
