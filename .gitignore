@@ -2,6 +2,7 @@
 ig_token.json
 .env
 last_uploaded.txt
+.sync_once.lock
 __pycache__/
 *.pyc
 .venv/

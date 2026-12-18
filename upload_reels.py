@@ -88,47 +88,52 @@ def format_caption(video_meta: dict, location_name: str = "Antalya") -> str:
     return caption.strip()
 
 
-def is_already_uploaded_today(tracker_path: str):
-    """Bugün (Mantıksal paylaşım günü: 06:00 - ertesi gün 05:59 TSİ) zaten otomatik bir Reels paylaşılıp paylaşılmadığını kontrol eder."""
+def load_tracker_strict(tracker_path: str) -> dict:
+    """Takip dosyasını katı şekilde okur; dosya bozuksa (örn. git çakışması) sessizce sıfırlamak yerine hata fırlatır."""
     if not os.path.exists(tracker_path):
-        return False, None
+        return {"uploaded_files": [], "history": []}
     try:
         with open(tracker_path, "r", encoding="utf-8") as f:
             data = json.load(f)
-        logical_today = (now_trt() - timedelta(hours=6)).strftime("%Y-%m-%d")
-        for item in reversed(data.get("history", [])):
-            if item.get("status") == "manual":
-                continue
-            item_logical = item.get("logical_day")
-            if not item_logical:
-                up_at = item.get("uploaded_at", "")
-                if len(up_at) >= 19:
-                    try:
-                        dt = datetime.fromisoformat(up_at)
-                        item_logical = (dt - timedelta(hours=6)).strftime("%Y-%m-%d")
-                    except Exception:
-                        item_logical = up_at[:10]
-            if item_logical == logical_today:
-                return True, item.get("filename")
+        if not isinstance(data, dict):
+            raise ValueError("yuklenenler.json geçerli bir JSON nesnesi değil.")
+        return data
     except Exception as e:
-        print("Uyarı: Takip geçmişi kontrol edilirken hata:", e)
+        raise RuntimeError(
+            f"KRİTİK GÜVENLİK DURDURMASI: '{tracker_path}' okunamadı veya bozuk ({e}). "
+            "Mükerrer paylaşımı önlemek için işlem iptal edildi!"
+        ) from e
+
+
+def is_already_uploaded_today(tracker_path: str):
+    """Bugün (Mantıksal paylaşım günü: 06:00 - ertesi gün 05:59 TSİ) zaten otomatik bir Reels paylaşılıp paylaşılmadığını kontrol eder."""
+    data = load_tracker_strict(tracker_path)
+    logical_today = (now_trt() - timedelta(hours=6)).strftime("%Y-%m-%d")
+    for item in reversed(data.get("history", [])):
+        if item.get("status") == "manual":
+            continue
+        item_logical = item.get("logical_day")
+        if not item_logical:
+            up_at = item.get("uploaded_at", "")
+            if len(up_at) >= 19:
+                try:
+                    dt = datetime.fromisoformat(up_at)
+                    item_logical = (dt - timedelta(hours=6)).strftime("%Y-%m-%d")
+                except Exception:
+                    item_logical = up_at[:10]
+        if item_logical == logical_today:
+            return True, item.get("filename")
     return False, None
 
 
 def find_next_video_in_queue(catalog_path: str, videos_dir: str, tracker_path: str):
     """
     Sıradaki paylaşılacak videoyu bulur:
-    1. Önce reels_katalogu.json içindeki sırayı (1..38) takip eder.
+    1. Önce reels_katalogu.json içindeki sırayı takip eder.
     2. Katalogdaki videolar bittiğinde REELS_VIDEOLARI klasörüne sonradan eklenmiş yeni .mp4 dosyalarını sırayla alır.
     """
-    uploaded_files = set()
-    if os.path.exists(tracker_path):
-        try:
-            with open(tracker_path, "r", encoding="utf-8") as f:
-                data = json.load(f)
-                uploaded_files = set(data.get("uploaded_files", []))
-        except Exception:
-            pass
+    data = load_tracker_strict(tracker_path)
+    uploaded_files = set(data.get("uploaded_files", []))
 
     catalog_videos = []
     default_location = "Antalya"
@@ -466,6 +471,43 @@ def main():
     ig_user_id = str(creds["ig_user_id"])
     location_id = str(creds.get("location_id") or resolve_antalya_location_id(access_token, default_loc_id))
     github_repo = creds.get("github_repo") or os.getenv("GITHUB_REPOSITORY", "hizarci84-dot/instagram-reels-otomasyon")
+
+    # 0. Canlı Instagram mükerrer paylaşım koruması (GitHub + Yerel yarış durumunu kesin engeller)
+    if not args.force:
+        logical_today = args.logical_day or (now_trt() - timedelta(hours=6)).strftime("%Y-%m-%d")
+        try:
+            recent = graph_api_request(
+                f"{GRAPH_BASE_URL}/{ig_user_id}/media",
+                method="GET",
+                data={
+                    "fields": "id,caption,timestamp,permalink,media_product_type",
+                    "limit": "10",
+                    "access_token": access_token,
+                },
+                timeout=20,
+            )
+            target_title = (video_meta.get("title") or "").strip()
+            for post in recent.get("data", []):
+                if post.get("media_product_type") != "REELS":
+                    continue
+                cap = post.get("caption") or ""
+                if target_title and target_title in cap:
+                    print(f"\n[GÜVENLİK ENGELİ] '{target_title}' başlıklı Reels Instagram'da zaten yayında: {post.get('permalink')}")
+                    print("Mükerrer paylaşım engellendi.")
+                    return
+                ts = post.get("timestamp", "")
+                if cap.startswith("📐 ") and ts:
+                    try:
+                        dt_trt = datetime.strptime(ts, "%Y-%m-%dT%H:%M:%S%z").astimezone(TRT_TZ)
+                        post_logical = (dt_trt - timedelta(hours=6)).strftime("%Y-%m-%d")
+                        if post_logical == logical_today:
+                            print(f"\n[GÜVENLİK ENGELİ] Bugün ({logical_today}) için otomatik bir Reels zaten Instagram'da yayında: {post.get('permalink')}")
+                            print("Eşzamanlı çift paylaşım engellendi.")
+                            return
+                    except Exception:
+                        pass
+        except Exception as guard_err:
+            print(f"  [Bilgi] Canlı Instagram ön kontrolü uyarısı: {guard_err}")
 
     # 1. GitHub Raw URL üzerinden Reels medya konteyneri oluştur (En hızlı ve kararlı yöntem)
     container_id = None
