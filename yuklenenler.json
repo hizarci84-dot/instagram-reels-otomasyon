@@ -42,7 +42,8 @@
     "tren_viraj_koni_mufit.mp4",
     "ucgen_en_guclu_sekil_mufit.mp4",
     "dunya_ip_paradoksu_mufit.mp4",
-    "kagit_42_katlama_ay_mufit.mp4"
+    "kagit_42_katlama_ay_mufit.mp4",
+    "mobius_seridi_mufit.mp4"
   ],
   "history": [
     {
@@ -467,6 +468,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-17",
       "uploaded_at": "2026-12-17T19:46:57.901699+03:00"
+    },
+    {
+      "filename": "mobius_seridi_mufit.mp4",
+      "title": "Sadece Tek Bir Yüzü Olan Şerit! (Möbius Şeridi Mucizesi)",
+      "media_id": "18115418540190076",
+      "permalink": "https://www.instagram.com/reel/DhGLUiITbAE/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-18",
+      "uploaded_at": "2026-12-18T19:26:06.344930+03:00"
     }
   ]
 }
