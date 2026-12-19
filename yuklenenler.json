@@ -43,7 +43,8 @@
     "ucgen_en_guclu_sekil_mufit.mp4",
     "dunya_ip_paradoksu_mufit.mp4",
     "kagit_42_katlama_ay_mufit.mp4",
-    "mobius_seridi_mufit.mp4"
+    "mobius_seridi_mufit.mp4",
+    "dort_renk_harita_mufit.mp4"
   ],
   "history": [
     {
@@ -478,6 +479,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-18",
       "uploaded_at": "2026-12-18T19:26:06.344930+03:00"
+    },
+    {
+      "filename": "dort_renk_harita_mufit.mp4",
+      "title": "Dünyadaki Her Harita Neden Sadece 4 Renkle Boyanabilir? (Dört Renk Mucizesi)",
+      "media_id": "18453037738183993",
+      "permalink": "https://www.instagram.com/reel/DhImsL8qjJE/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-19",
+      "uploaded_at": "2026-12-19T18:03:41.628550+03:00"
     }
   ]
 }
