@@ -438,6 +438,15 @@
     },
     {
       "order": 49,
+      "filename": "para_donme_paradoksu_mufit.mp4",
+      "title": "Bir Madeni Parayı Başka Bir Paranın Etrafında Döndürünce Neden 1 Değil, 2 Tam Tur Atar?",
+      "topic": "Madeni Para Dönme Paradoksu, Yuvarlanma Geometrisi ve Tusi Çifti",
+      "summary": "Aynı boyda iki madeni parayı yan yana koyup dıştakini kaydırmadan diğerinin etrafında 1 kez döndürdüğünüzde, kendi etrafında kaç tam tur atar? Herkes hemen 1 tur der; hatta 1982'deki ünlü SAT sınavında soruyu hazırlayan uzmanlar bile bu tuzağa düşüp doğru şıkkı seçeneklere koymayı unuttu! Gerçekte daha yolun yarısında 1 tam tur biter, tepeye döndüğünde ise tam 2 tur atar! Çünkü düz yolda 1 çevre giden paranın merkezi, yuvarlak paranın etrafında 2 kat büyük bir çember çizer: 1 tur kenar yuvarlanmasından, +1 bonus tur ise kapalı çember etrafında dolaşmaktan gelir! Üstelik bu gizli +1 kuralı uzayda da çalışır: Bir yılda 365 gün yaşarız ama Dünya Güneş etrafında döndüğü için kendi ekseninde aslında tam 366 kez döner!",
+      "question": "Hemen cebinizden aynı boyda 2 madeni para çıkarıp deneyin! Başta doğru tahmin edenler kimler? Yorumlarda buluşalım! 👇",
+      "hashtags": "#matematik #geometri #paradoks #madenipara #bilim #astronomi #tusiçifti #gezegendişli #günlükhayatvematematik #görselmatematik #mufithocailematematik #antalya"
+    },
+    {
+      "order": 50,
       "filename": "pascal_final.mp4",
       "title": "Pascal Üçgeninin İçindeki Gizli Desenler ve Sierpinski Fraktalı",
       "topic": "Kombinasyon ve Fraktallar",
@@ -446,7 +455,7 @@
       "hashtags": "#matematik #pascalüçgeni #binom #kombinasyon #fraktal #sierpinski #tytmatematik #aytmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 50,
+      "order": 51,
       "filename": "pisagor_final.mp4",
       "title": "Pisagor Teoremi ve Alanların Dansı: a² + b² Neden c² Eder?",
       "topic": "Geometri",
@@ -455,7 +464,7 @@
       "hashtags": "#matematik #geometri #pisagor #diküçgen #görselispat #tytgeometri #lgsmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 51,
+      "order": 52,
       "filename": "sinus_teoremi_final.mp4",
       "title": "Sinüs Teoremi: a/sin(A) Oranı Neden Çevrel Çemberin Çapına (2R) Eşittir?",
       "topic": "Trigonometri ve Geometri",
@@ -464,7 +473,7 @@
       "hashtags": "#matematik #sinüsteoremi #trigonometri #geometri #çevrelçember #aytmatematik #11sınıfmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 52,
+      "order": 53,
       "filename": "skaler_carpim_final.mp4",
       "title": "Vektörlerde Skaler (İç) Çarpım Gerçekte Neyi Ölçer?",
       "topic": "Vektörler ve Analitik Geometri",
@@ -473,7 +482,7 @@
       "hashtags": "#matematik #vektörler #skalerçarpım #analitikgeometri #fizik #aytmatematik #yksmatematik #görselmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 53,
+      "order": 54,
       "filename": "tek_sayilar_toplam_final.mp4",
       "title": "Ardışık Tek Sayıların Toplamı Neden Hep Tam Kare Çıkar? (1+3+5+... = n²)",
       "topic": "Sayılar ve Görsel İspat",
@@ -482,7 +491,7 @@
       "hashtags": "#matematik #teksayılar #tamkare #ardışıksayılar #görselispat #tytmatematik #lgsmatematik #sayılar #mufithocailematematik #antalya"
     },
     {
-      "order": 54,
+      "order": 55,
       "filename": "thales_final.mp4",
       "title": "Thales Piramitlerin Boyunu Sadece Gölgesiyle Nasıl Ölçtü?",
       "topic": "Geometri ve Benzerlik",
@@ -491,7 +500,7 @@
       "hashtags": "#matematik #geometri #thales #benzerlik #üçgenler #tytgeometri #lgsmatematik #matematiktarihi #mufithocailematematik #antalya"
     },
     {
-      "order": 55,
+      "order": 56,
       "filename": "turev_final.mp4",
       "title": "Türev Nedir? Anlık Değişim Oranı ve Teğetin Eğimi",
       "topic": "Kalkülüs ve Türev",
@@ -500,7 +509,7 @@
       "hashtags": "#matematik #türev #limit #kalkülüs #aytmatematik #12sınıfmatematik #yksmatematik #teğet #mufithocailematematik #antalya"
     },
     {
-      "order": 56,
+      "order": 57,
       "filename": "canli_matematik_final.mp4",
       "title": "Matematik Ezberlemek Değil, Düzeni Görebilmektir! (3-4-5 Üçgeni)",
       "topic": "Geometri",
@@ -509,7 +518,7 @@
       "hashtags": "#matematik #geometri #pisagor #görselmatematik #tytmatematik #lgsmatematik #eğitim #ispat #mufithocailematematik #antalya"
     },
     {
-      "order": 57,
+      "order": 58,
       "filename": "cemberde_kuvvet_final.mp4",
       "title": "Çemberde Kuvvet Teoremi: Teğet ve Kesenin Gizli Oranı",
       "topic": "Geometri",
@@ -518,7 +527,7 @@
       "hashtags": "#matematik #geometri #çemberdekuvvet #çember #tytgeometri #aytgeometri #yksmatematik #görselispat #mufithocailematematik #antalya"
     },
     {
-      "order": 58,
+      "order": 59,
       "filename": "zenon_paradoksu_final.mp4",
       "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
       "topic": "Analiz ve Sonsuz Seriler",
@@ -527,7 +536,7 @@
       "hashtags": "#matematik #zenonparadoksu #sonsuzluk #limit #diziler #paradoks #felsefe #aytmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 59,
+      "order": 60,
       "filename": "ramsey_teoremi_final.mp4",
       "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
       "topic": "Ayrık Matematik ve Kombinatorik",
