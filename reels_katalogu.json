@@ -447,6 +447,33 @@
     },
     {
       "order": 50,
+      "filename": "kiyi_seridi_paradoksu_mufit.mp4",
+      "title": "İki Komşu Ülke Aynı Sınırı Ölçünce Neden Farklı Uzunluk Bulur? (Kıyı Şeridi Paradoksu)",
+      "topic": "Kıyı Şeridi Paradoksu, Koch Kar Tanesi ve Fraktal Geometri",
+      "summary": "İspanya ve Portekiz kendi ortak sınırlarını ölçtü: İspanya 987 km, Portekiz ise 1214 km buldu! Aynı sınırda tam %23 fark çıktı ve kimse hata yapmamıştı! Bütün sır cetvelin boyunda gizli: 200 km'lik dev cetvel koyları ve burunları atlayıp düz geçer; cetveli küçültüp kayalara, çakıllara ve kum tanelerine indiğinizde kıyı uzunluğu durmadan büyüyüp sonsuza doğru gider! Tıpkı minik bir çembere sığan ama çevresi sonsuz olan Koch Kar Tanesi gibi, doğa bu fraktal hileyi akciğerlerimizden ağaç dallarına ve telefon antenlerine kadar her yerde kullanır!",
+      "question": "Bir haritada kıyı uzunluğu görünce artık ilk sorumuz belli: Hangi cetvelle ölçüldü? En kıvrımlı kıyı sizce nerede, yoruma yazın! 👇",
+      "hashtags": "#matematik #geometri #fraktal #kıyışeridiparadoksu #mandelbrot #kochkartanesi #bilim #coğrafya #görselmatematik #mufithocailematematik #antalya"
+    },
+    {
+      "order": 51,
+      "filename": "benford_yasasi_mufit.mp4",
+      "title": "Dünyadaki Sayıların Neden Neredeyse Üçte Biri 1 ile Başlar? (Benford Yasası)",
+      "topic": "Benford Yasası, Doğal Verilerin İlk Rakamı ve Adli Muhasebe",
+      "summary": "Dünyadaki nehir uzunluklarını, şehir nüfuslarını ve elektrik faturalarını toplayın: İlk rakamlar 1'den 9'a eşit (%11) dağılmaz! Gerçek verilerin neredeyse üçte biri (%30,1) 1 ile başlar, 9 ise sadece %4,6'dır! Çünkü 100'den 200'e çıkmak tam %100 büyüme isterken, 900'den 1000'e geçmek sadece %11'lik minik bir adımdır ve 1000'i geçince yeniden dev 1 bölgesine düşersiniz! Üstelik bu yasa ölçü biriminden bağımsızdır ve bugün denetçiler tarafından sahte fatura ile uydurma bilançoları yakalamak için kullanılır!",
+      "question": "Şimdi telefonunuzdaki son 20 fatura veya banka harcamanızın ilk rakamına bakın! En çok hangi rakam çıktı, yorumlarda paylaşalım! 👇",
+      "hashtags": "#matematik #benfordyasası #istatistik #veribilimi #sahtefatura #bilim #günlükhayatvematematik #görselmatematik #mufithocailematematik #antalya"
+    },
+    {
+      "order": 52,
+      "filename": "tuylu_top_teoremi_mufit.mp4",
+      "title": "Dünyada Her An En Az Bir Noktada Rüzgar Neden Sıfırdır? (Tüylü Top Teoremi)",
+      "topic": "Tüylü Top Teoremi, Topoloji, Kasırga Gözü ve Simit Füzyon Reaktörleri",
+      "summary": "Şu anda Dünya üzerinde fırtınalar kopsa bile, gezegende en az bir noktada rüzgarın tam 0 olması matematiksel olarak zorunludur! Cevap başınızın tepesindeki saç girdabında gizli: Bir küreyi hiç girdap bırakmadan dümdüz taramak topolojik olarak imkansızdır! Oysa şekli simit (torus) yapınca tüm akış tek bir girdap bile olmadan kusursuzca döner! Dünya yüzeyindeki rüzgarlar da küre üzerindeki tüyler gibidir; üstelik mühendisler bu kural yüzünden manyetik sızıntıyı önlemek için nükleer füzyon reaktörlerini küre değil simit yapar!",
+      "question": "Aynaya bakınca başınızdaki saç girdabının bir matematik teoremi olduğunu hatırlayın! Sizde kaç girdap var, yoruma yazın! 👇",
+      "hashtags": "#matematik #topoloji #tüylütopteoremi #fizik #meteoroloji #füzyon #tokamak #bilim #görselmatematik #mufithocailematematik #antalya"
+    },
+    {
+      "order": 53,
       "filename": "pascal_final.mp4",
       "title": "Pascal Üçgeninin İçindeki Gizli Desenler ve Sierpinski Fraktalı",
       "topic": "Kombinasyon ve Fraktallar",
@@ -455,7 +482,7 @@
       "hashtags": "#matematik #pascalüçgeni #binom #kombinasyon #fraktal #sierpinski #tytmatematik #aytmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 51,
+      "order": 54,
       "filename": "pisagor_final.mp4",
       "title": "Pisagor Teoremi ve Alanların Dansı: a² + b² Neden c² Eder?",
       "topic": "Geometri",
@@ -464,7 +491,7 @@
       "hashtags": "#matematik #geometri #pisagor #diküçgen #görselispat #tytgeometri #lgsmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 52,
+      "order": 55,
       "filename": "sinus_teoremi_final.mp4",
       "title": "Sinüs Teoremi: a/sin(A) Oranı Neden Çevrel Çemberin Çapına (2R) Eşittir?",
       "topic": "Trigonometri ve Geometri",
@@ -473,7 +500,7 @@
       "hashtags": "#matematik #sinüsteoremi #trigonometri #geometri #çevrelçember #aytmatematik #11sınıfmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 53,
+      "order": 56,
       "filename": "skaler_carpim_final.mp4",
       "title": "Vektörlerde Skaler (İç) Çarpım Gerçekte Neyi Ölçer?",
       "topic": "Vektörler ve Analitik Geometri",
@@ -482,7 +509,7 @@
       "hashtags": "#matematik #vektörler #skalerçarpım #analitikgeometri #fizik #aytmatematik #yksmatematik #görselmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 54,
+      "order": 57,
       "filename": "tek_sayilar_toplam_final.mp4",
       "title": "Ardışık Tek Sayıların Toplamı Neden Hep Tam Kare Çıkar? (1+3+5+... = n²)",
       "topic": "Sayılar ve Görsel İspat",
@@ -491,7 +518,7 @@
       "hashtags": "#matematik #teksayılar #tamkare #ardışıksayılar #görselispat #tytmatematik #lgsmatematik #sayılar #mufithocailematematik #antalya"
     },
     {
-      "order": 55,
+      "order": 58,
       "filename": "thales_final.mp4",
       "title": "Thales Piramitlerin Boyunu Sadece Gölgesiyle Nasıl Ölçtü?",
       "topic": "Geometri ve Benzerlik",
@@ -500,7 +527,7 @@
       "hashtags": "#matematik #geometri #thales #benzerlik #üçgenler #tytgeometri #lgsmatematik #matematiktarihi #mufithocailematematik #antalya"
     },
     {
-      "order": 56,
+      "order": 59,
       "filename": "turev_final.mp4",
       "title": "Türev Nedir? Anlık Değişim Oranı ve Teğetin Eğimi",
       "topic": "Kalkülüs ve Türev",
@@ -509,7 +536,7 @@
       "hashtags": "#matematik #türev #limit #kalkülüs #aytmatematik #12sınıfmatematik #yksmatematik #teğet #mufithocailematematik #antalya"
     },
     {
-      "order": 57,
+      "order": 60,
       "filename": "canli_matematik_final.mp4",
       "title": "Matematik Ezberlemek Değil, Düzeni Görebilmektir! (3-4-5 Üçgeni)",
       "topic": "Geometri",
@@ -518,7 +545,7 @@
       "hashtags": "#matematik #geometri #pisagor #görselmatematik #tytmatematik #lgsmatematik #eğitim #ispat #mufithocailematematik #antalya"
     },
     {
-      "order": 58,
+      "order": 61,
       "filename": "cemberde_kuvvet_final.mp4",
       "title": "Çemberde Kuvvet Teoremi: Teğet ve Kesenin Gizli Oranı",
       "topic": "Geometri",
@@ -527,7 +554,7 @@
       "hashtags": "#matematik #geometri #çemberdekuvvet #çember #tytgeometri #aytgeometri #yksmatematik #görselispat #mufithocailematematik #antalya"
     },
     {
-      "order": 59,
+      "order": 62,
       "filename": "zenon_paradoksu_final.mp4",
       "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
       "topic": "Analiz ve Sonsuz Seriler",
@@ -536,40 +563,13 @@
       "hashtags": "#matematik #zenonparadoksu #sonsuzluk #limit #diziler #paradoks #felsefe #aytmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 60,
+      "order": 63,
       "filename": "ramsey_teoremi_final.mp4",
       "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
       "topic": "Ayrık Matematik ve Kombinatorik",
       "summary": "Rastgele seçilen 6 kişiyi bir odaya toplarsanız; bu 6 kişiden en az 3'ü ya birbirini karşılıklı olarak tanır ya da en az 3'ü birbirine tamamen yabancıdır! Kaosun ortasında bile düzenin kaçınılmaz olduğunu kanıtlayan Ramsey Teoremi!",
       "question": "Sizce bu kuralın 5 kişilik bir grupta bozulduğu bir durum çizilebilir mi? Yorumlarda tartışalım! 👇",
       "hashtags": "#matematik #ramseyteoremi #çizgekuramı #kombinatorik #olimpiyatmatematiği #mantık #zekasoruları #tytmatematik #mufithocailematematik #antalya"
-    },
-    {
-      "order": 61,
-      "filename": "kiyi_seridi_paradoksu_mufit.mp4",
-      "title": "Kiyi Seridi Paradoksu Mufit | Görsel Matematik İspatı",
-      "topic": "Matematik ve Geometri",
-      "summary": "Kiyi Seridi Paradoksu Mufit konusunun formüllerini ezberlemek yerine, arkasındaki geometrik ve matematiksel mantığı görsel animasyonla adım adım keşfediyoruz.",
-      "question": "Kiyi Seridi Paradoksu Mufit konusunda sizin aklınıza ilk hangi kural veya yöntem geliyor? Yorumlarda buluşalım! 👇",
-      "hashtags": "#matematik #geometri #tytmatematik #aytmatematik #yksmatematik #lgsmatematik #görselispat #mufithocailematematik #antalya"
-    },
-    {
-      "order": 62,
-      "filename": "benford_yasasi_mufit.mp4",
-      "title": "Benford Yasasi Mufit | Görsel Matematik İspatı",
-      "topic": "Matematik ve Geometri",
-      "summary": "Benford Yasasi Mufit konusunun formüllerini ezberlemek yerine, arkasındaki geometrik ve matematiksel mantığı görsel animasyonla adım adım keşfediyoruz.",
-      "question": "Benford Yasasi Mufit konusunda sizin aklınıza ilk hangi kural veya yöntem geliyor? Yorumlarda buluşalım! 👇",
-      "hashtags": "#matematik #geometri #tytmatematik #aytmatematik #yksmatematik #lgsmatematik #görselispat #mufithocailematematik #antalya"
-    },
-    {
-      "order": 63,
-      "filename": "tuylu_top_teoremi_mufit.mp4",
-      "title": "Tuylu Top Teoremi Mufit | Görsel Matematik İspatı",
-      "topic": "Matematik ve Geometri",
-      "summary": "Tuylu Top Teoremi Mufit konusunun formüllerini ezberlemek yerine, arkasındaki geometrik ve matematiksel mantığı görsel animasyonla adım adım keşfediyoruz.",
-      "question": "Tuylu Top Teoremi Mufit konusunda sizin aklınıza ilk hangi kural veya yöntem geliyor? Yorumlarda buluşalım! 👇",
-      "hashtags": "#matematik #geometri #tytmatematik #aytmatematik #yksmatematik #lgsmatematik #görselispat #mufithocailematematik #antalya"
     }
   ]
 }
