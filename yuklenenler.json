@@ -45,7 +45,8 @@
     "kagit_42_katlama_ay_mufit.mp4",
     "mobius_seridi_mufit.mp4",
     "dort_renk_harita_mufit.mp4",
-    "sallanan_masa_mucizesi_mufit.mp4"
+    "sallanan_masa_mucizesi_mufit.mp4",
+    "pizza_gauss_teoremi_mufit.mp4"
   ],
   "history": [
     {
@@ -500,6 +501,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-20",
       "uploaded_at": "2026-12-20T18:09:36.527243+03:00"
+    },
+    {
+      "filename": "pizza_gauss_teoremi_mufit.mp4",
+      "title": "Pizza Dilimini Neden Bükerek Yeriz? (Gauss'un Muhteşem Teoremi)",
+      "media_id": "18116593109226182",
+      "permalink": "https://www.instagram.com/reel/DhN_EUJAtqD/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-21",
+      "uploaded_at": "2026-12-21T20:13:07.961644+03:00"
     }
   ]
 }
