@@ -46,7 +46,8 @@
     "mobius_seridi_mufit.mp4",
     "dort_renk_harita_mufit.mp4",
     "sallanan_masa_mucizesi_mufit.mp4",
-    "pizza_gauss_teoremi_mufit.mp4"
+    "pizza_gauss_teoremi_mufit.mp4",
+    "ayna_sag_sol_geometri_mufit.mp4"
   ],
   "history": [
     {
@@ -511,6 +512,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-21",
       "uploaded_at": "2026-12-21T20:13:07.961644+03:00"
+    },
+    {
+      "filename": "ayna_sag_sol_geometri_mufit.mp4",
+      "title": "Aynalar Neden Sağ ile Solu Ters Çevirir de Yukarı ile Aşağıyı Çevirmez?",
+      "media_id": "18156932470642024",
+      "permalink": "https://www.instagram.com/reel/DhQm088hipA/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-22",
+      "uploaded_at": "2026-12-22T20:38:50.087195+03:00"
     }
   ]
 }
