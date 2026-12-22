@@ -474,6 +474,15 @@
     },
     {
       "order": 53,
+      "filename": "hilbert_sonsuz_otel_mufit.mp4",
+      "title": "Sonsuz Odalı Otel Tamamen Doluyken, Sonsuz Yeni Misafiri Nasıl Alır? (Hilbert Oteli Paradoksu)",
+      "topic": "Hilbert Oteli Paradoksu, Sonsuz Kümeler ve Cantor'un Daha Büyük Sonsuzları",
+      "summary": "Sonsuz tane odası olan dev bir otel hayal edin ve bütün odaları tamamen dolu! Normal bir otelde yer biter; ama matematikçi David Hilbert'in ünlü sonsuz otelinde herkes bir yan odaya kayınca 1. oda anında boşalır! Ya kapıya sonsuz yolculu dev bir otobüs gelirse? Çözüm dahiyane: Her eski misafir oda numarasını 2 ile çarpıp sadece çift odalara geçer; böylece 1, 3, 5, 7 diye sonsuza giden bütün tek odalar boşalır ve sonsuz otobüs tamamen sığar! Üstelik sonsuz tane sonsuz otobüs bile çapraz zikzakla sığar; ancak Georg Cantor'un kanıtladığı gibi 0 ile 1 arasındaki ondalık sayılar o kadar büyük bir sonsuzdur ki bu otele asla sığmaz!",
+      "question": "Matematikte sonsuz bir sayı değil, bambaşka bir evrendir! Bu otelde siz kaç numaralı odada kalmak isterdiniz, yoruma yazın! 👇",
+      "hashtags": "#matematik #hilbertoteli #sonsuzluk #cantor #kümelerkuramı #paradoks #bilim #görselmatematik #mufithocailematematik #antalya"
+    },
+    {
+      "order": 54,
       "filename": "pascal_final.mp4",
       "title": "Pascal Üçgeninin İçindeki Gizli Desenler ve Sierpinski Fraktalı",
       "topic": "Kombinasyon ve Fraktallar",
@@ -482,7 +491,7 @@
       "hashtags": "#matematik #pascalüçgeni #binom #kombinasyon #fraktal #sierpinski #tytmatematik #aytmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 54,
+      "order": 55,
       "filename": "pisagor_final.mp4",
       "title": "Pisagor Teoremi ve Alanların Dansı: a² + b² Neden c² Eder?",
       "topic": "Geometri",
@@ -491,7 +500,7 @@
       "hashtags": "#matematik #geometri #pisagor #diküçgen #görselispat #tytgeometri #lgsmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 55,
+      "order": 56,
       "filename": "sinus_teoremi_final.mp4",
       "title": "Sinüs Teoremi: a/sin(A) Oranı Neden Çevrel Çemberin Çapına (2R) Eşittir?",
       "topic": "Trigonometri ve Geometri",
@@ -500,7 +509,7 @@
       "hashtags": "#matematik #sinüsteoremi #trigonometri #geometri #çevrelçember #aytmatematik #11sınıfmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 56,
+      "order": 57,
       "filename": "skaler_carpim_final.mp4",
       "title": "Vektörlerde Skaler (İç) Çarpım Gerçekte Neyi Ölçer?",
       "topic": "Vektörler ve Analitik Geometri",
@@ -509,7 +518,7 @@
       "hashtags": "#matematik #vektörler #skalerçarpım #analitikgeometri #fizik #aytmatematik #yksmatematik #görselmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 57,
+      "order": 58,
       "filename": "tek_sayilar_toplam_final.mp4",
       "title": "Ardışık Tek Sayıların Toplamı Neden Hep Tam Kare Çıkar? (1+3+5+... = n²)",
       "topic": "Sayılar ve Görsel İspat",
@@ -518,7 +527,7 @@
       "hashtags": "#matematik #teksayılar #tamkare #ardışıksayılar #görselispat #tytmatematik #lgsmatematik #sayılar #mufithocailematematik #antalya"
     },
     {
-      "order": 58,
+      "order": 59,
       "filename": "thales_final.mp4",
       "title": "Thales Piramitlerin Boyunu Sadece Gölgesiyle Nasıl Ölçtü?",
       "topic": "Geometri ve Benzerlik",
@@ -527,7 +536,7 @@
       "hashtags": "#matematik #geometri #thales #benzerlik #üçgenler #tytgeometri #lgsmatematik #matematiktarihi #mufithocailematematik #antalya"
     },
     {
-      "order": 59,
+      "order": 60,
       "filename": "turev_final.mp4",
       "title": "Türev Nedir? Anlık Değişim Oranı ve Teğetin Eğimi",
       "topic": "Kalkülüs ve Türev",
@@ -536,7 +545,7 @@
       "hashtags": "#matematik #türev #limit #kalkülüs #aytmatematik #12sınıfmatematik #yksmatematik #teğet #mufithocailematematik #antalya"
     },
     {
-      "order": 60,
+      "order": 61,
       "filename": "canli_matematik_final.mp4",
       "title": "Matematik Ezberlemek Değil, Düzeni Görebilmektir! (3-4-5 Üçgeni)",
       "topic": "Geometri",
@@ -545,7 +554,7 @@
       "hashtags": "#matematik #geometri #pisagor #görselmatematik #tytmatematik #lgsmatematik #eğitim #ispat #mufithocailematematik #antalya"
     },
     {
-      "order": 61,
+      "order": 62,
       "filename": "cemberde_kuvvet_final.mp4",
       "title": "Çemberde Kuvvet Teoremi: Teğet ve Kesenin Gizli Oranı",
       "topic": "Geometri",
@@ -554,7 +563,7 @@
       "hashtags": "#matematik #geometri #çemberdekuvvet #çember #tytgeometri #aytgeometri #yksmatematik #görselispat #mufithocailematematik #antalya"
     },
     {
-      "order": 62,
+      "order": 63,
       "filename": "zenon_paradoksu_final.mp4",
       "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
       "topic": "Analiz ve Sonsuz Seriler",
@@ -563,7 +572,7 @@
       "hashtags": "#matematik #zenonparadoksu #sonsuzluk #limit #diziler #paradoks #felsefe #aytmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 63,
+      "order": 64,
       "filename": "ramsey_teoremi_final.mp4",
       "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
       "topic": "Ayrık Matematik ve Kombinatorik",
