@@ -47,7 +47,8 @@
     "dort_renk_harita_mufit.mp4",
     "sallanan_masa_mucizesi_mufit.mp4",
     "pizza_gauss_teoremi_mufit.mp4",
-    "ayna_sag_sol_geometri_mufit.mp4"
+    "ayna_sag_sol_geometri_mufit.mp4",
+    "para_donme_paradoksu_mufit.mp4"
   ],
   "history": [
     {
@@ -522,6 +523,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-22",
       "uploaded_at": "2026-12-22T20:38:50.087195+03:00"
+    },
+    {
+      "filename": "para_donme_paradoksu_mufit.mp4",
+      "title": "Bir Madeni Parayı Başka Bir Paranın Etrafında Döndürünce Neden 1 Değil, 2 Tam Tur Atar?",
+      "media_id": "18154248256561433",
+      "permalink": "https://www.instagram.com/reel/DhS6pCRBlIM/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-23",
+      "uploaded_at": "2026-12-23T18:10:15.571208+03:00"
     }
   ]
 }
