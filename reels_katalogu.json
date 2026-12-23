@@ -483,6 +483,15 @@
     },
     {
       "order": 54,
+      "filename": "kardiyoit_carpim_tablosu_mufit.mp4",
+      "title": "Kahve Fincanındaki Gizli Çarpım Tablosu! (Kardiyoit, Işık Kaustiği ve Mandelbrot'un Kalbi)",
+      "topic": "Kardiyoit, Optik Kaustik, Modüler Çarpım Tablosu ve Mandelbrot Kümesi",
+      "summary": "Sabah kahvenizin ya da çayınızın içinde parlayan o gizli kalp şeklini hiç fark ettiniz mi? Güneş ışığı fincanın parlak iç duvarına çarptığında her ışın geldiği açıyla yansır ve kesişerek kusursuz bir kardiyoit (kalp eğrisi) çizer! İşin en şaşırtıcı yanı ise ışığı tamamen unutup bir çemberdeki her sayıyı düz çizgiyle sadece 2 katına (1→2, 2→4, 3→6, 4→8...) bağladığınızda, tek bir eğri bile çizmeden birebir aynı kalbin ortaya çıkmasıdır! Çarpanı 3, 4 ve 5 yaptıkça matematik çiçekleri açar; üstelik Mandelbrot fraktalının ana gövdesi ve stüdyo mikrofonlarının ses alma alanı da birebir aynı kardiyoit geometrisidir!",
+      "question": "Kahvenizden çarpım tablosuna, fraktallardan mikrofonlara evren aynı çizgiyle konuşur! Bir dahaki kahvenizde bu kalbi arayacak mısınız? Yorumlara yazın! 👇",
+      "hashtags": "#matematik #kardiyoit #geometri #mandelbrot #çarpımtablosu #optik #fraktal #bilim #görselmatematik #mufithocailematematik #antalya"
+    },
+    {
+      "order": 55,
       "filename": "pascal_final.mp4",
       "title": "Pascal Üçgeninin İçindeki Gizli Desenler ve Sierpinski Fraktalı",
       "topic": "Kombinasyon ve Fraktallar",
@@ -491,7 +500,7 @@
       "hashtags": "#matematik #pascalüçgeni #binom #kombinasyon #fraktal #sierpinski #tytmatematik #aytmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 55,
+      "order": 56,
       "filename": "pisagor_final.mp4",
       "title": "Pisagor Teoremi ve Alanların Dansı: a² + b² Neden c² Eder?",
       "topic": "Geometri",
@@ -500,7 +509,7 @@
       "hashtags": "#matematik #geometri #pisagor #diküçgen #görselispat #tytgeometri #lgsmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 56,
+      "order": 57,
       "filename": "sinus_teoremi_final.mp4",
       "title": "Sinüs Teoremi: a/sin(A) Oranı Neden Çevrel Çemberin Çapına (2R) Eşittir?",
       "topic": "Trigonometri ve Geometri",
@@ -509,7 +518,7 @@
       "hashtags": "#matematik #sinüsteoremi #trigonometri #geometri #çevrelçember #aytmatematik #11sınıfmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 57,
+      "order": 58,
       "filename": "skaler_carpim_final.mp4",
       "title": "Vektörlerde Skaler (İç) Çarpım Gerçekte Neyi Ölçer?",
       "topic": "Vektörler ve Analitik Geometri",
@@ -518,7 +527,7 @@
       "hashtags": "#matematik #vektörler #skalerçarpım #analitikgeometri #fizik #aytmatematik #yksmatematik #görselmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 58,
+      "order": 59,
       "filename": "tek_sayilar_toplam_final.mp4",
       "title": "Ardışık Tek Sayıların Toplamı Neden Hep Tam Kare Çıkar? (1+3+5+... = n²)",
       "topic": "Sayılar ve Görsel İspat",
@@ -527,7 +536,7 @@
       "hashtags": "#matematik #teksayılar #tamkare #ardışıksayılar #görselispat #tytmatematik #lgsmatematik #sayılar #mufithocailematematik #antalya"
     },
     {
-      "order": 59,
+      "order": 60,
       "filename": "thales_final.mp4",
       "title": "Thales Piramitlerin Boyunu Sadece Gölgesiyle Nasıl Ölçtü?",
       "topic": "Geometri ve Benzerlik",
@@ -536,7 +545,7 @@
       "hashtags": "#matematik #geometri #thales #benzerlik #üçgenler #tytgeometri #lgsmatematik #matematiktarihi #mufithocailematematik #antalya"
     },
     {
-      "order": 60,
+      "order": 61,
       "filename": "turev_final.mp4",
       "title": "Türev Nedir? Anlık Değişim Oranı ve Teğetin Eğimi",
       "topic": "Kalkülüs ve Türev",
@@ -545,7 +554,7 @@
       "hashtags": "#matematik #türev #limit #kalkülüs #aytmatematik #12sınıfmatematik #yksmatematik #teğet #mufithocailematematik #antalya"
     },
     {
-      "order": 61,
+      "order": 62,
       "filename": "canli_matematik_final.mp4",
       "title": "Matematik Ezberlemek Değil, Düzeni Görebilmektir! (3-4-5 Üçgeni)",
       "topic": "Geometri",
@@ -554,7 +563,7 @@
       "hashtags": "#matematik #geometri #pisagor #görselmatematik #tytmatematik #lgsmatematik #eğitim #ispat #mufithocailematematik #antalya"
     },
     {
-      "order": 62,
+      "order": 63,
       "filename": "cemberde_kuvvet_final.mp4",
       "title": "Çemberde Kuvvet Teoremi: Teğet ve Kesenin Gizli Oranı",
       "topic": "Geometri",
@@ -563,7 +572,7 @@
       "hashtags": "#matematik #geometri #çemberdekuvvet #çember #tytgeometri #aytgeometri #yksmatematik #görselispat #mufithocailematematik #antalya"
     },
     {
-      "order": 63,
+      "order": 64,
       "filename": "zenon_paradoksu_final.mp4",
       "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
       "topic": "Analiz ve Sonsuz Seriler",
@@ -572,7 +581,7 @@
       "hashtags": "#matematik #zenonparadoksu #sonsuzluk #limit #diziler #paradoks #felsefe #aytmatematik #yksmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 64,
+      "order": 65,
       "filename": "ramsey_teoremi_final.mp4",
       "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
       "topic": "Ayrık Matematik ve Kombinatorik",
