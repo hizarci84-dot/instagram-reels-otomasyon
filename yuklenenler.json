@@ -48,7 +48,8 @@
     "sallanan_masa_mucizesi_mufit.mp4",
     "pizza_gauss_teoremi_mufit.mp4",
     "ayna_sag_sol_geometri_mufit.mp4",
-    "para_donme_paradoksu_mufit.mp4"
+    "para_donme_paradoksu_mufit.mp4",
+    "kiyi_seridi_paradoksu_mufit.mp4"
   ],
   "history": [
     {
@@ -533,6 +534,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-23",
       "uploaded_at": "2026-12-23T18:10:15.571208+03:00"
+    },
+    {
+      "filename": "kiyi_seridi_paradoksu_mufit.mp4",
+      "title": "İki Komşu Ülke Aynı Sınırı Ölçünce Neden Farklı Uzunluk Bulur? (Kıyı Şeridi Paradoksu)",
+      "media_id": "18111228542377021",
+      "permalink": "https://www.instagram.com/reel/DhVfJcDTBNh/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-24",
+      "uploaded_at": "2026-12-24T18:07:49.908085+03:00"
     }
   ]
 }
