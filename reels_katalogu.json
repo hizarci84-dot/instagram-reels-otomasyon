@@ -469,8 +469,8 @@
       "title": "Dünyada Her An En Az Bir Noktada Rüzgar Neden Sıfırdır? (Tüylü Top Teoremi)",
       "topic": "Tüylü Top Teoremi, Topoloji, Kasırga Gözü ve Simit Füzyon Reaktörleri",
       "summary": "Şu anda Dünya üzerinde fırtınalar kopsa bile, gezegende en az bir noktada rüzgarın tam 0 olması matematiksel olarak zorunludur! Cevap başınızın tepesindeki saç girdabında gizli: Bir küreyi hiç girdap bırakmadan dümdüz taramak topolojik olarak imkansızdır! Oysa şekli simit (torus) yapınca tüm akış tek bir girdap bile olmadan kusursuzca döner! Dünya yüzeyindeki rüzgarlar da küre üzerindeki tüyler gibidir; üstelik mühendisler bu kural yüzünden manyetik sızıntıyı önlemek için nükleer füzyon reaktörlerini küre değil simit yapar!",
-      "question": "Aynaya bakınca başınızdaki saç girdabının bir matematik teoremi olduğunu hatırlayın! Sizde kaç girdap var, yoruma yazın! 👇",
-      "hashtags": "#matematik #topoloji #tüylütopteoremi #fizik #meteoroloji #füzyon #tokamak #bilim #görselmatematik #mufithocailematematik #antalya"
+      "question": "Başında kaç saç girdabı var: 1 mi, 2 mi? Tek sayıyla yoruma yaz! 👇",
+      "hashtags": "#matematik #topoloji #tüylütopteoremi #mufithocailematematik #antalya"
     },
     {
       "order": 53,
@@ -478,8 +478,8 @@
       "title": "Sonsuz Odalı Otel Tamamen Doluyken, Sonsuz Yeni Misafiri Nasıl Alır? (Hilbert Oteli Paradoksu)",
       "topic": "Hilbert Oteli Paradoksu, Sonsuz Kümeler ve Cantor'un Daha Büyük Sonsuzları",
       "summary": "Sonsuz tane odası olan dev bir otel hayal edin ve bütün odaları tamamen dolu! Normal bir otelde yer biter; ama matematikçi David Hilbert'in ünlü sonsuz otelinde herkes bir yan odaya kayınca 1. oda anında boşalır! Ya kapıya sonsuz yolculu dev bir otobüs gelirse? Çözüm dahiyane: Her eski misafir oda numarasını 2 ile çarpıp sadece çift odalara geçer; böylece 1, 3, 5, 7 diye sonsuza giden bütün tek odalar boşalır ve sonsuz otobüs tamamen sığar! Üstelik sonsuz tane sonsuz otobüs bile çapraz zikzakla sığar; ancak Georg Cantor'un kanıtladığı gibi 0 ile 1 arasındaki ondalık sayılar o kadar büyük bir sonsuzdur ki bu otele asla sığmaz!",
-      "question": "Matematikte sonsuz bir sayı değil, bambaşka bir evrendir! Bu otelde siz kaç numaralı odada kalmak isterdiniz, yoruma yazın! 👇",
-      "hashtags": "#matematik #hilbertoteli #sonsuzluk #cantor #kümelerkuramı #paradoks #bilim #görselmatematik #mufithocailematematik #antalya"
+      "question": "Tamamen dolu sonsuz otele sonsuz yeni kişi sığar mı? İlk tepkin: EVET / HAYIR 👇",
+      "hashtags": "#matematik #hilbertoteli #sonsuzluk #mufithocailematematik #antalya"
     },
     {
       "order": 54,
@@ -487,53 +487,53 @@
       "title": "Kahve Fincanındaki Gizli Çarpım Tablosu! (Kardiyoit, Işık Kaustiği ve Mandelbrot'un Kalbi)",
       "topic": "Kardiyoit, Optik Kaustik, Modüler Çarpım Tablosu ve Mandelbrot Kümesi",
       "summary": "Sabah kahvenizin ya da çayınızın içinde parlayan o gizli kalp şeklini hiç fark ettiniz mi? Güneş ışığı fincanın parlak iç duvarına çarptığında her ışın geldiği açıyla yansır ve kesişerek kusursuz bir kardiyoit (kalp eğrisi) çizer! İşin en şaşırtıcı yanı ise ışığı tamamen unutup bir çemberdeki her sayıyı düz çizgiyle sadece 2 katına (1→2, 2→4, 3→6, 4→8...) bağladığınızda, tek bir eğri bile çizmeden birebir aynı kalbin ortaya çıkmasıdır! Çarpanı 3, 4 ve 5 yaptıkça matematik çiçekleri açar; üstelik Mandelbrot fraktalının ana gövdesi ve stüdyo mikrofonlarının ses alma alanı da birebir aynı kardiyoit geometrisidir!",
-      "question": "Kahvenizden çarpım tablosuna, fraktallardan mikrofonlara evren aynı çizgiyle konuşur! Bir dahaki kahvenizde bu kalbi arayacak mısınız? Yorumlara yazın! 👇",
-      "hashtags": "#matematik #kardiyoit #geometri #mandelbrot #çarpımtablosu #optik #fraktal #bilim #görselmatematik #mufithocailematematik #antalya"
+      "question": "Kahve fincanındaki bu kalbi daha önce fark etmiş miydin? EVET / HAYIR yaz! 👇",
+      "hashtags": "#matematik #kardiyoit #fraktal #mufithocailematematik #antalya"
     },
     {
       "order": 55,
+      "filename": "zenon_paradoksu_final.mp4",
+      "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
+      "topic": "Analiz ve Sonsuz Seriler",
+      "summary": "Antik Yunan filozofu Zenon, tarihin en hızlı koşucusu Aşil'in kendisinden önde başlayan bir kaplumbağayı asla yakalayamayacağını iddia etti! Sonsuz sayıda adımın toplamı nasıl sonlu bir zamana eşit olur? Limit ve sonsuz serilerle Zenon'un mantık tuzağını çözüyoruz!",
+      "question": "Sence Aşil kaplumbağayı GEÇER mi, GEÇEMEZ mi? Tek kelimeyle yoruma yaz! 👇",
+      "hashtags": "#matematik #zenonparadoksu #sonsuzluk #mufithocailematematik #antalya"
+    },
+    {
+      "order": 56,
+      "filename": "ramsey_teoremi_final.mp4",
+      "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
+      "topic": "Ayrık Matematik ve Kombinatorik",
+      "summary": "Rastgele seçilen 6 kişiyi bir odaya toplarsanız; bu 6 kişiden en az 3'ü ya birbirini karşılıklı olarak tanır ya da en az 3'ü birbirine tamamen yabancıdır! Kaosun ortasında bile düzenin kaçınılmaz olduğunu kanıtlayan Ramsey Teoremi!",
+      "question": "6 kişilik odada 3 ortak arkadaş veya 3 yabancı zorunlu mu? EVET / HAYIR 👇",
+      "hashtags": "#matematik #ramseyteoremi #zekasoruları #mufithocailematematik #antalya"
+    },
+    {
+      "order": 57,
       "filename": "pascal_final.mp4",
       "title": "Pascal Üçgeninin İçindeki Gizli Desenler ve Sierpinski Fraktalı",
       "topic": "Kombinasyon ve Fraktallar",
       "summary": "Üstteki iki sayıyı toplayarak oluşturduğumuz Pascal Üçgeni; binom açılımından 2'nin kuvvetlerine, Fibonacci sayılarından tek sayıları boyadığımızda beliren Sierpinski Üçgeni fraktalına kadar inanılmaz bir hazine saklıyor!",
-      "question": "Pascal üçgeninin n. satırındaki sayıların toplamı neden her zaman 2ⁿ verir? 👇",
-      "hashtags": "#matematik #pascalüçgeni #binom #kombinasyon #fraktal #sierpinski #tytmatematik #aytmatematik #mufithocailematematik #antalya"
-    },
-    {
-      "order": 56,
-      "filename": "pisagor_final.mp4",
-      "title": "Pisagor Teoremi ve Alanların Dansı: a² + b² Neden c² Eder?",
-      "topic": "Geometri",
-      "summary": "Dik üçgende dik kenarlar üzerine kurulan iki karenin alanları toplamı, hipotenüs üzerindeki büyük karenin alanına nasıl tam olarak eşit olur? Parçaların yer değiştirmesiyle Pisagor'un en zarif görsel kanıtı!",
-      "question": "3-4-5 üçgeni dışında en çok kullandığınız özel dik üçgen hangisi? Yorumlara yazın! 👇",
-      "hashtags": "#matematik #geometri #pisagor #diküçgen #görselispat #tytgeometri #lgsmatematik #yksmatematik #mufithocailematematik #antalya"
-    },
-    {
-      "order": 57,
-      "filename": "sinus_teoremi_final.mp4",
-      "title": "Sinüs Teoremi: a/sin(A) Oranı Neden Çevrel Çemberin Çapına (2R) Eşittir?",
-      "topic": "Trigonometri ve Geometri",
-      "summary": "Bir üçgende kenar uzunluğunun karşı açının sinüsüne oranı neden üçgenin etrafına çizilen çevrel çemberin çapını (2R) verir? Çapı gören çevre açının 90° olmasıyla birleşen muazzam kanıt!",
-      "question": "Sinüs Teoremi mi yoksa Kosinüs Teoremi mi sorularda daha pratik geliyor? 👇",
-      "hashtags": "#matematik #sinüsteoremi #trigonometri #geometri #çevrelçember #aytmatematik #11sınıfmatematik #yksmatematik #mufithocailematematik #antalya"
+      "question": "Pascal üçgeninin 5. satır toplamı kaç eder? Tek sayıyla yoruma yaz! 👇",
+      "hashtags": "#matematik #pascalüçgeni #fraktal #mufithocailematematik #antalya"
     },
     {
       "order": 58,
-      "filename": "skaler_carpim_final.mp4",
-      "title": "Vektörlerde Skaler (İç) Çarpım Gerçekte Neyi Ölçer?",
-      "topic": "Vektörler ve Analitik Geometri",
-      "summary": "İki vektörün skaler çarpımı neden bir vektör değil de tek bir sayı üretir? Bir vektörün diğeri üzerindeki gölgesi (izdüşümü) ve diklik şartının (cos 90° = 0) görsel yorumu!",
-      "question": "İki vektör birbirine dik olduğunda skaler çarpımlarının sıfır çıkması hangi sorularda hayat kurtarıyor? 👇",
-      "hashtags": "#matematik #vektörler #skalerçarpım #analitikgeometri #fizik #aytmatematik #yksmatematik #görselmatematik #mufithocailematematik #antalya"
-    },
-    {
-      "order": 59,
       "filename": "tek_sayilar_toplam_final.mp4",
       "title": "Ardışık Tek Sayıların Toplamı Neden Hep Tam Kare Çıkar? (1+3+5+... = n²)",
       "topic": "Sayılar ve Görsel İspat",
       "summary": "1 + 3 = 4 (2²), 1 + 3 + 5 = 9 (3²), 1 + 3 + 5 + 7 = 16 (4²)... Ardışık tek sayıları topladığımızda neden her seferinde kusursuz bir tam kare sayı elde ederiz? L şeklindeki katmanların kareyi tamamlama dansı!",
-      "question": "İlk 10 pozitif tek sayının toplamı kaçtır? Formülsüz sadece bu görselle cevabı 1 saniyede yazabilirsiniz! 👇",
-      "hashtags": "#matematik #teksayılar #tamkare #ardışıksayılar #görselispat #tytmatematik #lgsmatematik #sayılar #mufithocailematematik #antalya"
+      "question": "İlk 10 tek sayının toplamı kaçtır? Formülsüz 1 saniyede yoruma yaz! 👇",
+      "hashtags": "#matematik #teksayılar #görselispat #mufithocailematematik #antalya"
+    },
+    {
+      "order": 59,
+      "filename": "pisagor_final.mp4",
+      "title": "Pisagor Teoremi ve Alanların Dansı: a² + b² Neden c² Eder?",
+      "topic": "Geometri",
+      "summary": "Dik üçgende dik kenarlar üzerine kurulan iki karenin alanları toplamı, hipotenüs üzerindeki büyük karenin alanına nasıl tam olarak eşit olur? Parçaların yer değiştirmesiyle Pisagor'un en zarif görsel kanıtı!",
+      "question": "En sevdiğin özel dik üçgen hangisi? (3-4-5 / 5-12-13 / 8-15-17) Yoruma yaz! 👇",
+      "hashtags": "#matematik #geometri #pisagor #mufithocailematematik #antalya"
     },
     {
       "order": 60,
@@ -541,8 +541,8 @@
       "title": "Thales Piramitlerin Boyunu Sadece Gölgesiyle Nasıl Ölçtü?",
       "topic": "Geometri ve Benzerlik",
       "summary": "Antik çağda Thales, Mısır piramitlerinin tepesine tırmanmadan yüksekliğini nasıl hatasız hesapladı? Paralel ışınlar, gölge boyları ve üçgende benzerlik oranlarının doğurduğu Thales Teoremi!",
-      "question": "Geometride benzerlik oranı k ise alanlar oranı neden k² olur? Yorumlarda buluşalım! 👇",
-      "hashtags": "#matematik #geometri #thales #benzerlik #üçgenler #tytgeometri #lgsmatematik #matematiktarihi #mufithocailematematik #antalya"
+      "question": "Benzerlik oranı 3 ise alanlar oranı kaçtır? Tek sayıyla yoruma yaz! 👇",
+      "hashtags": "#matematik #geometri #thales #mufithocailematematik #antalya"
     },
     {
       "order": 61,
@@ -550,44 +550,44 @@
       "title": "Türev Nedir? Anlık Değişim Oranı ve Teğetin Eğimi",
       "topic": "Kalkülüs ve Türev",
       "summary": "Hareket eden bir aracın tam o salisedeki anlık hızını nasıl ölçeriz? Kirişin iki noktasını birbirine sonsuz yaklaştırarak kesen doğruyu teğet doğruya dönüştürdüğümüz an: Türev!",
-      "question": "AYT Matematikte en sevdiğiniz konu Türev mi İntegral mi? 👇",
-      "hashtags": "#matematik #türev #limit #kalkülüs #aytmatematik #12sınıfmatematik #yksmatematik #teğet #mufithocailematematik #antalya"
+      "question": "AYT'de hangisi daha keyifli: TÜREV mi, İNTEGRAL mi? Tek kelime yaz! 👇",
+      "hashtags": "#matematik #türev #aytmatematik #mufithocailematematik #antalya"
     },
     {
       "order": 62,
+      "filename": "sinus_teoremi_final.mp4",
+      "title": "Sinüs Teoremi: a/sin(A) Oranı Neden Çevrel Çemberin Çapına (2R) Eşittir?",
+      "topic": "Trigonometri ve Geometri",
+      "summary": "Bir üçgende kenar uzunluğunun karşı açının sinüsüne oranı neden üçgenin etrafına çizilen çevrel çemberin çapını (2R) verir? Çapı gören çevre açının 90° olmasıyla birleşen muazzam kanıt!",
+      "question": "Sorularda hangisi daha pratik: SİNÜS mü, KOSİNÜS mü? Tek kelime yaz! 👇",
+      "hashtags": "#matematik #trigonometri #sinüsteoremi #mufithocailematematik #antalya"
+    },
+    {
+      "order": 63,
+      "filename": "skaler_carpim_final.mp4",
+      "title": "Vektörlerde Skaler (İç) Çarpım Gerçekte Neyi Ölçer?",
+      "topic": "Vektörler ve Analitik Geometri",
+      "summary": "İki vektörün skaler çarpımı neden bir vektör değil de tek bir sayı üretir? Bir vektörün diğeri üzerindeki gölgesi (izdüşümü) ve diklik şartının (cos 90° = 0) görsel yorumu!",
+      "question": "İki vektör birbirine dikse skaler çarpım kaç çıkar? Tek sayıyla yaz! 👇",
+      "hashtags": "#matematik #vektörler #analitikgeometri #mufithocailematematik #antalya"
+    },
+    {
+      "order": 64,
       "filename": "canli_matematik_final.mp4",
       "title": "Matematik Ezberlemek Değil, Düzeni Görebilmektir! (3-4-5 Üçgeni)",
       "topic": "Geometri",
       "summary": "3'ün karesi 9, 4'ün karesi 16 ve toplamları tam 25 yani 5'in karesi! Formülleri ezberleyip geçmek yerine sayıların ve şekillerin arasındaki bu kusursuz uyumu görmek matematiği bambaşka kılar.",
-      "question": "Matematiği görsellerle ve ispatlarla öğrenmek bakış açınızı nasıl değiştirdi? Yorumlarda paylaşın! 👇",
-      "hashtags": "#matematik #geometri #pisagor #görselmatematik #tytmatematik #lgsmatematik #eğitim #ispat #mufithocailematematik #antalya"
+      "question": "Matematiği görsel ispatla öğrenmek daha kalıcı mı? EVET / HAYIR yaz! 👇",
+      "hashtags": "#matematik #geometri #görselmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 63,
+      "order": 65,
       "filename": "cemberde_kuvvet_final.mp4",
       "title": "Çemberde Kuvvet Teoremi: Teğet ve Kesenin Gizli Oranı",
       "topic": "Geometri",
       "summary": "Bir çemberin dışındaki bir P noktasından çembere çizilen teğet ve kesen doğrular arasında nasıl bir bağıntı vardır? Teğet parçasının karesinin neden kesen parçalarının çarpımına eşit olduğunu benzer üçgenlerle görsel olarak kanıtlıyoruz!",
-      "question": "Çemberde kuvvet soruları karşınıza çıktığında benzerlik mi kuruyorsunuz yoksa doğrudan kuvvet formülünü mü uyguluyorsunuz? Yorumlarda buluşalım! 👇",
-      "hashtags": "#matematik #geometri #çemberdekuvvet #çember #tytgeometri #aytgeometri #yksmatematik #görselispat #mufithocailematematik #antalya"
-    },
-    {
-      "order": 64,
-      "filename": "zenon_paradoksu_final.mp4",
-      "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
-      "topic": "Analiz ve Sonsuz Seriler",
-      "summary": "Antik Yunan filozofu Zenon, tarihin en hızlı koşucusu Aşil'in kendisinden önde başlayan bir kaplumbağayı asla yakalayamayacağını iddia etti! Sonsuz sayıda adımın toplamı nasıl sonlu bir zamana eşit olur? Limit ve sonsuz serilerle Zenon'un mantık tuzağını çözüyoruz!",
-      "question": "Sonsuz sayıda parçanın toplamının sonlu bir sayı çıkması size de ilk başta şaşırtıcı gelmiş miydi? Yorumlarda buluşalım! 👇",
-      "hashtags": "#matematik #zenonparadoksu #sonsuzluk #limit #diziler #paradoks #felsefe #aytmatematik #yksmatematik #mufithocailematematik #antalya"
-    },
-    {
-      "order": 65,
-      "filename": "ramsey_teoremi_final.mp4",
-      "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
-      "topic": "Ayrık Matematik ve Kombinatorik",
-      "summary": "Rastgele seçilen 6 kişiyi bir odaya toplarsanız; bu 6 kişiden en az 3'ü ya birbirini karşılıklı olarak tanır ya da en az 3'ü birbirine tamamen yabancıdır! Kaosun ortasında bile düzenin kaçınılmaz olduğunu kanıtlayan Ramsey Teoremi!",
-      "question": "Sizce bu kuralın 5 kişilik bir grupta bozulduğu bir durum çizilebilir mi? Yorumlarda tartışalım! 👇",
-      "hashtags": "#matematik #ramseyteoremi #çizgekuramı #kombinatorik #olimpiyatmatematiği #mantık #zekasoruları #tytmatematik #mufithocailematematik #antalya"
+      "question": "Çemberde kuvvet sorularında hangisi: BENZERLİK mi, FORMÜL mü? Yoruma yaz! 👇",
+      "hashtags": "#matematik #geometri #çemberdekuvvet #mufithocailematematik #antalya"
     }
   ]
 }

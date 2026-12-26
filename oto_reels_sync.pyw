@@ -186,8 +186,8 @@ def add_to_catalog_if_missing(filename: str):
         "title": f"{clean_title} | Görsel Matematik İspatı",
         "topic": "Matematik ve Geometri",
         "summary": sub_summary,
-        "question": f"{clean_title} konusunda sizin aklınıza ilk hangi kural veya yöntem geliyor? Yorumlarda buluşalım! 👇",
-        "hashtags": "#matematik #geometri #tytmatematik #aytmatematik #yksmatematik #lgsmatematik #görselispat #mufithocailematematik #antalya",
+        "question": "Bu görsel kanıtı daha önce biliyor muydun? Tek kelime yaz: EVET / HAYIR 👇",
+        "hashtags": "#matematik #geometri #görselispat #mufithocailematematik #antalya",
     }
     videos.append(new_entry)
 

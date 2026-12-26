@@ -49,7 +49,8 @@
     "pizza_gauss_teoremi_mufit.mp4",
     "ayna_sag_sol_geometri_mufit.mp4",
     "para_donme_paradoksu_mufit.mp4",
-    "kiyi_seridi_paradoksu_mufit.mp4"
+    "kiyi_seridi_paradoksu_mufit.mp4",
+    "benford_yasasi_mufit.mp4"
   ],
   "history": [
     {
@@ -544,6 +545,17 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-24",
       "uploaded_at": "2026-12-24T18:07:49.908085+03:00"
+    },
+    {
+      "filename": "benford_yasasi_mufit.mp4",
+      "title": "Dünyadaki Sayıların Neden Neredeyse Üçte Biri 1 ile Başlar? (Benford Yasası)",
+      "media_id": "17964677949016629",
+      "permalink": "https://www.instagram.com/reel/DhYDRlSImjX/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-25",
+      "uploaded_at": "2026-12-25T18:02:09+03:00",
+      "reconciled": true
     }
   ]
 }

@@ -51,7 +51,7 @@ def clean_video_title_from_filename(filename: str) -> str:
 
 
 def build_fallback_metadata(filename: str) -> dict:
-    """Katalogda tanımlı olmayan yeni videolar için otomatik açıklama ve soru üretir."""
+    """Katalogda tanımlı olmayan yeni videolar için otomatik açıklama ve düşük sürtünmeli yorum sorusu üretir."""
     clean_title = clean_video_title_from_filename(filename)
     return {
         "order": 999,
@@ -60,29 +60,42 @@ def build_fallback_metadata(filename: str) -> dict:
         "topic": "Matematik ve Geometri",
         "summary": (
             f"{clean_title} konusunun formüllerini ezberlemek yerine, "
-            f"arkasındaki geometrik ve matematiksel mantığı adım adım görsel animasyonla keşfediyoruz."
+            f"arkasındaki geometrik mantığı görsel animasyonla keşfediyoruz."
         ),
-        "question": f"{clean_title} konusunda sizin en çok dikkat ettiğiniz püf noktası nedir? Yorumlarda buluşalım! 👇",
-        "hashtags": (
-            "#matematik #geometri #tytmatematik #aytmatematik #yksmatematik "
-            "#lgsmatematik #görselmatematik #ispat #mufithocailematematik #antalya"
-        ),
+        "question": "Bu görsel kanıtı daha önce görmüş müydün? Tek kelimeyle yoruma yaz: EVET / HAYIR 👇",
+        "hashtags": "#matematik #geometri #görselispat #mufithocailematematik #antalya",
     }
 
 
+def _limit_hashtags(raw_hashtags: str, max_tags: int = 5) -> str:
+    """Instagram 2025-2026 kuralına uygun en fazla 5 odaklı hashtag seçer (#mufithocailematematik ve #antalya korunur)."""
+    tokens = [t.strip() for t in (raw_hashtags or "").split() if t.strip().startswith("#")]
+    pinned = ["#mufithocailematematik", "#antalya"]
+    topics = []
+    seen = {p.lower() for p in pinned}
+    for t in tokens:
+        tl = t.lower()
+        if tl not in seen:
+            seen.add(tl)
+            topics.append(t)
+    selected = topics[: max(0, max_tags - len(pinned))] + pinned
+    return " ".join(selected[:max_tags])
+
+
 def format_caption(video_meta: dict, location_name: str = "Antalya") -> str:
-    """Instagram Reels açıklama (caption) metnini oluşturur."""
-    title = video_meta.get("title", "")
-    summary = video_meta.get("summary", "")
-    question = video_meta.get("question", "")
-    hashtags = video_meta.get("hashtags", "")
+    """Yüksek etkileşimli (yorum + kaydetme + DM paylaşım + takip CTA + max 5 hashtag) Reels açıklaması oluşturur."""
+    title = (video_meta.get("title") or "").strip()
+    summary = (video_meta.get("summary") or "").strip()
+    question = (video_meta.get("question") or "").strip()
+    hashtags = _limit_hashtags(video_meta.get("hashtags", ""), max_tags=5)
 
     caption = (
         f"📐 {title}\n\n"
         f"✨ {summary}\n\n"
-        f"🤔 {question}\n\n"
-        f"📍 {location_name}\n"
-        f"👨‍🏫 @mufithocailematematik\n\n"
+        f"💬 {question}\n\n"
+        f"🔖 Tekrar izlemek için KAYDET · ✈️ Şaşıracak arkadaşına GÖNDER.\n"
+        f"➕ Her gün 1 matematik sırrı için @mufithocailematematik takip et.\n"
+        f"📍 {location_name}\n\n"
         f"{hashtags}"
     )
     return caption.strip()
@@ -472,7 +485,7 @@ def main():
     location_id = str(creds.get("location_id") or resolve_antalya_location_id(access_token, default_loc_id))
     github_repo = creds.get("github_repo") or os.getenv("GITHUB_REPOSITORY", "hizarci84-dot/instagram-reels-otomasyon")
 
-    # 0. Canlı Instagram mükerrer paylaşım koruması (GitHub + Yerel yarış durumunu kesin engeller)
+    # 0. Canlı Instagram mükerrer paylaşım koruması + kendi kendini onaran kuyruk eşitlemesi
     if not args.force:
         logical_today = args.logical_day or (now_trt() - timedelta(hours=6)).strftime("%Y-%m-%d")
         try:
@@ -481,20 +494,16 @@ def main():
                 method="GET",
                 data={
                     "fields": "id,caption,timestamp,permalink,media_product_type",
-                    "limit": "10",
+                    "limit": "15",
                     "access_token": access_token,
                 },
                 timeout=20,
             )
-            target_title = (video_meta.get("title") or "").strip()
-            for post in recent.get("data", []):
-                if post.get("media_product_type") != "REELS":
-                    continue
+            recent_reels = [p for p in recent.get("data", []) if p.get("media_product_type") == "REELS"]
+
+            # Önce bugün (mantıksal gün) için zaten otomatik bir Wox Reels yayında mı kontrol et
+            for post in recent_reels:
                 cap = post.get("caption") or ""
-                if target_title and target_title in cap:
-                    print(f"\n[GÜVENLİK ENGELİ] '{target_title}' başlıklı Reels Instagram'da zaten yayında: {post.get('permalink')}")
-                    print("Mükerrer paylaşım engellendi.")
-                    return
                 ts = post.get("timestamp", "")
                 if cap.startswith("📐 ") and ts:
                     try:
@@ -506,6 +515,58 @@ def main():
                             return
                     except Exception:
                         pass
+
+            # Sıradaki video önceki günlerde zaten yayınlanmış ama yuklenenler.json'a işlenmemişse otomatik onar ve sıradakine geç
+            reconciled = False
+            while video_meta:
+                target_title = (video_meta.get("title") or "").strip()
+                matched_post = next(
+                    (p for p in recent_reels if target_title and target_title in (p.get("caption") or "")),
+                    None,
+                )
+                if not matched_post:
+                    break
+                print(
+                    f"\n[OTOMATİK ONARIM] '{video_meta['filename']}' Instagram'da zaten yayında ({matched_post.get('permalink')}). "
+                    "yuklenenler.json eşitleniyor ve sıradaki videoya geçiliyor..."
+                )
+                trk = load_tracker_strict(args.tracker)
+                if video_meta["filename"] not in trk.setdefault("uploaded_files", []):
+                    trk["uploaded_files"].append(video_meta["filename"])
+                mts = matched_post.get("timestamp", "")
+                try:
+                    mdt = datetime.strptime(mts, "%Y-%m-%dT%H:%M:%S%z").astimezone(TRT_TZ)
+                    m_logical = (mdt - timedelta(hours=6)).strftime("%Y-%m-%d")
+                    m_iso = mdt.isoformat()
+                except Exception:
+                    m_logical = now_trt().strftime("%Y-%m-%d")
+                    m_iso = now_trt().isoformat()
+                trk.setdefault("history", []).append({
+                    "filename": video_meta["filename"],
+                    "title": target_title,
+                    "media_id": matched_post.get("id"),
+                    "permalink": matched_post.get("permalink"),
+                    "location": location_name,
+                    "location_id": location_id,
+                    "logical_day": m_logical,
+                    "uploaded_at": m_iso,
+                    "reconciled": True,
+                })
+                with open(args.tracker, "w", encoding="utf-8") as f:
+                    json.dump(trk, f, indent=2, ensure_ascii=False)
+                reconciled = True
+
+                video_meta, full_path, location_name, default_loc_id, done_count = find_next_video_in_queue(
+                    CATALOG_FILE, VIDEOS_DIR, args.tracker
+                )
+                if not video_meta or not full_path:
+                    print("\n🎉 Katalogdaki tüm Reels videoları zaten yayınlanmış!")
+                    return
+                filename = video_meta["filename"]
+                caption = format_caption(video_meta, location_name=location_name)
+
+            if reconciled:
+                print(f"▶ Onarım Sonrası Yeni Sıradaki Video (#{done_count + 1}): {filename} — {video_meta.get('title')}")
         except Exception as guard_err:
             print(f"  [Bilgi] Canlı Instagram ön kontrolü uyarısı: {guard_err}")
 
