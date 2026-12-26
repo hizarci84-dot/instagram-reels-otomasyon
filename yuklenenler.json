@@ -50,7 +50,8 @@
     "ayna_sag_sol_geometri_mufit.mp4",
     "para_donme_paradoksu_mufit.mp4",
     "kiyi_seridi_paradoksu_mufit.mp4",
-    "benford_yasasi_mufit.mp4"
+    "benford_yasasi_mufit.mp4",
+    "tuylu_top_teoremi_mufit.mp4"
   ],
   "history": [
     {
@@ -556,6 +557,16 @@
       "logical_day": "2026-12-25",
       "uploaded_at": "2026-12-25T18:02:09+03:00",
       "reconciled": true
+    },
+    {
+      "filename": "tuylu_top_teoremi_mufit.mp4",
+      "title": "Dünyada Her An En Az Bir Noktada Rüzgar Neden Sıfırdır? (Tüylü Top Teoremi)",
+      "media_id": "18133548677483755",
+      "permalink": "https://www.instagram.com/reel/Dhao-ZVB6Ks/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-26",
+      "uploaded_at": "2026-12-26T18:09:52.502104+03:00"
     }
   ]
 }
