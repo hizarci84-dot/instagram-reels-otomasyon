@@ -492,6 +492,15 @@
     },
     {
       "order": 55,
+      "filename": "tusi_cifti_duz_cizgi_mufit.mp4",
+      "title": "Sadece Daireler Dönerek Nasıl Kusursuz Düz Çizgi Çizer? (Tûsî Çifti & 8 Top Göz Yanılsaması!)",
+      "topic": "Tûsî Çifti, Hiposikloitler (Deltoit, Astroit) ve Dairesel Hareketten Doğrusal Hareket",
+      "summary": "Büyük bir çemberin içinde yarı boyutta küçük bir tekerlek yuvarlansa, üzerindeki tek bir kırmızı nokta sizce nasıl bir yol çizer? Çoğu kişi dalgalı bir çiçek bekler; ama nokta 1 milim bile sapmadan dümdüz bir çizgi çizer! Tekerleğe 2, 4 ve 8 nokta ekleyip çemberi gizlediğinizde ise her nokta sadece düz rayında giderken beyniniz dönen bir tekerlek görür! 1247 yılında büyük bilgin Nasîrüddin Tûsî'nin keşfettiği, 300 yıl sonra Kopernik'e de ilham veren bu şaşırtıcı geometri (Tûsî Çifti), bugün matbaa makinelerinden hassas motorlara kadar dönen dişlileri sürtünmesiz düz pistonlara dönüştürüyor!",
+      "question": "Dairelerin içindeki bu düz çizgi, matematiğin en zarif sihridir! Çizgiler gizlenince siz de dönen bir tekerlek gördünüz mü? Yorumlara yazın! 👇",
+      "hashtags": "#matematik #tusiçifti #geometri #optikyanılsama #illüzyon #hiposikloit #bilimtarihi #görselmatematik #mufithocailematematik #antalya"
+    },
+    {
+      "order": 56,
       "filename": "zenon_paradoksu_final.mp4",
       "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
       "topic": "Analiz ve Sonsuz Seriler",
@@ -500,7 +509,7 @@
       "hashtags": "#matematik #zenonparadoksu #sonsuzluk #mufithocailematematik #antalya"
     },
     {
-      "order": 56,
+      "order": 57,
       "filename": "ramsey_teoremi_final.mp4",
       "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
       "topic": "Ayrık Matematik ve Kombinatorik",
@@ -509,7 +518,7 @@
       "hashtags": "#matematik #ramseyteoremi #zekasoruları #mufithocailematematik #antalya"
     },
     {
-      "order": 57,
+      "order": 58,
       "filename": "pascal_final.mp4",
       "title": "Pascal Üçgeninin İçindeki Gizli Desenler ve Sierpinski Fraktalı",
       "topic": "Kombinasyon ve Fraktallar",
@@ -518,7 +527,7 @@
       "hashtags": "#matematik #pascalüçgeni #fraktal #mufithocailematematik #antalya"
     },
     {
-      "order": 58,
+      "order": 59,
       "filename": "tek_sayilar_toplam_final.mp4",
       "title": "Ardışık Tek Sayıların Toplamı Neden Hep Tam Kare Çıkar? (1+3+5+... = n²)",
       "topic": "Sayılar ve Görsel İspat",
@@ -527,7 +536,7 @@
       "hashtags": "#matematik #teksayılar #görselispat #mufithocailematematik #antalya"
     },
     {
-      "order": 59,
+      "order": 60,
       "filename": "pisagor_final.mp4",
       "title": "Pisagor Teoremi ve Alanların Dansı: a² + b² Neden c² Eder?",
       "topic": "Geometri",
@@ -536,7 +545,7 @@
       "hashtags": "#matematik #geometri #pisagor #mufithocailematematik #antalya"
     },
     {
-      "order": 60,
+      "order": 61,
       "filename": "thales_final.mp4",
       "title": "Thales Piramitlerin Boyunu Sadece Gölgesiyle Nasıl Ölçtü?",
       "topic": "Geometri ve Benzerlik",
@@ -545,7 +554,7 @@
       "hashtags": "#matematik #geometri #thales #mufithocailematematik #antalya"
     },
     {
-      "order": 61,
+      "order": 62,
       "filename": "turev_final.mp4",
       "title": "Türev Nedir? Anlık Değişim Oranı ve Teğetin Eğimi",
       "topic": "Kalkülüs ve Türev",
@@ -554,7 +563,7 @@
       "hashtags": "#matematik #türev #aytmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 62,
+      "order": 63,
       "filename": "sinus_teoremi_final.mp4",
       "title": "Sinüs Teoremi: a/sin(A) Oranı Neden Çevrel Çemberin Çapına (2R) Eşittir?",
       "topic": "Trigonometri ve Geometri",
@@ -563,7 +572,7 @@
       "hashtags": "#matematik #trigonometri #sinüsteoremi #mufithocailematematik #antalya"
     },
     {
-      "order": 63,
+      "order": 64,
       "filename": "skaler_carpim_final.mp4",
       "title": "Vektörlerde Skaler (İç) Çarpım Gerçekte Neyi Ölçer?",
       "topic": "Vektörler ve Analitik Geometri",
@@ -572,7 +581,7 @@
       "hashtags": "#matematik #vektörler #analitikgeometri #mufithocailematematik #antalya"
     },
     {
-      "order": 64,
+      "order": 65,
       "filename": "canli_matematik_final.mp4",
       "title": "Matematik Ezberlemek Değil, Düzeni Görebilmektir! (3-4-5 Üçgeni)",
       "topic": "Geometri",
@@ -581,7 +590,7 @@
       "hashtags": "#matematik #geometri #görselmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 65,
+      "order": 66,
       "filename": "cemberde_kuvvet_final.mp4",
       "title": "Çemberde Kuvvet Teoremi: Teğet ve Kesenin Gizli Oranı",
       "topic": "Geometri",
