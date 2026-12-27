@@ -51,7 +51,8 @@
     "para_donme_paradoksu_mufit.mp4",
     "kiyi_seridi_paradoksu_mufit.mp4",
     "benford_yasasi_mufit.mp4",
-    "tuylu_top_teoremi_mufit.mp4"
+    "tuylu_top_teoremi_mufit.mp4",
+    "hilbert_sonsuz_otel_mufit.mp4"
   ],
   "history": [
     {
@@ -567,6 +568,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-26",
       "uploaded_at": "2026-12-26T18:09:52.502104+03:00"
+    },
+    {
+      "filename": "hilbert_sonsuz_otel_mufit.mp4",
+      "title": "Sonsuz Odalı Otel Tamamen Doluyken, Sonsuz Yeni Misafiri Nasıl Alır? (Hilbert Oteli Paradoksu)",
+      "media_id": "18071022773630521",
+      "permalink": "https://www.instagram.com/reel/DhdNUc_Bal8/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-27",
+      "uploaded_at": "2026-12-27T18:06:02.639194+03:00"
     }
   ]
 }
