@@ -501,6 +501,15 @@
     },
     {
       "order": 56,
+      "filename": "buffon_ignesi_pi_mufit.mp4",
+      "title": "Yere Rastgele Kibrit Atarak Pi Sayısını (3,14159...) Bulabilir misiniz? (Buffon'un İğnesi!)",
+      "topic": "Buffon'un İğnesi, Geometrik Olasılık, Buffon'un Eriştesi Kanıtı ve Monte Carlo Yöntemi",
+      "summary": "Elinize bir kutu kibrit alıp tahta aralığı tam 1 kibrit boyu olan ahşap bir zemine rastgele atsanız, hiç daire çizmeden Pi sayısını (3,14159...) bulabileceğinizi biliyor muydunuz? Yüzlerce kibrit attıktan sonra toplam sayının 2 katını çizgiyi kesenlere böldüğünüzde sonuç hep 3,14'e yaklaşır! Peki ortada tek bir çember yokken Pi nereden çıktı? Kibritleri büküp çapı tahta aralığı kadar bir çember yaptığınızda nereye atarsanız atın çizgileri daima tam 2 kez keser — yani π kibrit uzunluğu 2 kesişim, 1 kibrit ise ortalama 2/π kesişim verir! 1777'de Buffon'un bulduğu, 1901'de Lazzarini'nin 3.408 atışla 6 basamak doğru hesapladığı bu deney, bugün roketlerden yapay zekâya kadar Monte Carlo simülasyonlarının atasıdır!",
+      "question": "Rastgeleliğin içinde bile kusursuz bir düzen saklı! Evde 1 kutu kibrit ve çizgili kâğıtla Pi'yi denemek ister miydiniz? Yorumlara yazın! 👇",
+      "hashtags": "#matematik #pisayısı #buffonuniğnesi #olasılık #montecarlo #geometri #bilim #görselmatematik #mufithocailematematik #antalya"
+    },
+    {
+      "order": 57,
       "filename": "zenon_paradoksu_final.mp4",
       "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
       "topic": "Analiz ve Sonsuz Seriler",
@@ -509,7 +518,7 @@
       "hashtags": "#matematik #zenonparadoksu #sonsuzluk #mufithocailematematik #antalya"
     },
     {
-      "order": 57,
+      "order": 58,
       "filename": "ramsey_teoremi_final.mp4",
       "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
       "topic": "Ayrık Matematik ve Kombinatorik",
@@ -518,7 +527,7 @@
       "hashtags": "#matematik #ramseyteoremi #zekasoruları #mufithocailematematik #antalya"
     },
     {
-      "order": 58,
+      "order": 59,
       "filename": "pascal_final.mp4",
       "title": "Pascal Üçgeninin İçindeki Gizli Desenler ve Sierpinski Fraktalı",
       "topic": "Kombinasyon ve Fraktallar",
@@ -527,7 +536,7 @@
       "hashtags": "#matematik #pascalüçgeni #fraktal #mufithocailematematik #antalya"
     },
     {
-      "order": 59,
+      "order": 60,
       "filename": "tek_sayilar_toplam_final.mp4",
       "title": "Ardışık Tek Sayıların Toplamı Neden Hep Tam Kare Çıkar? (1+3+5+... = n²)",
       "topic": "Sayılar ve Görsel İspat",
@@ -536,7 +545,7 @@
       "hashtags": "#matematik #teksayılar #görselispat #mufithocailematematik #antalya"
     },
     {
-      "order": 60,
+      "order": 61,
       "filename": "pisagor_final.mp4",
       "title": "Pisagor Teoremi ve Alanların Dansı: a² + b² Neden c² Eder?",
       "topic": "Geometri",
@@ -545,7 +554,7 @@
       "hashtags": "#matematik #geometri #pisagor #mufithocailematematik #antalya"
     },
     {
-      "order": 61,
+      "order": 62,
       "filename": "thales_final.mp4",
       "title": "Thales Piramitlerin Boyunu Sadece Gölgesiyle Nasıl Ölçtü?",
       "topic": "Geometri ve Benzerlik",
@@ -554,7 +563,7 @@
       "hashtags": "#matematik #geometri #thales #mufithocailematematik #antalya"
     },
     {
-      "order": 62,
+      "order": 63,
       "filename": "turev_final.mp4",
       "title": "Türev Nedir? Anlık Değişim Oranı ve Teğetin Eğimi",
       "topic": "Kalkülüs ve Türev",
@@ -563,7 +572,7 @@
       "hashtags": "#matematik #türev #aytmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 63,
+      "order": 64,
       "filename": "sinus_teoremi_final.mp4",
       "title": "Sinüs Teoremi: a/sin(A) Oranı Neden Çevrel Çemberin Çapına (2R) Eşittir?",
       "topic": "Trigonometri ve Geometri",
@@ -572,7 +581,7 @@
       "hashtags": "#matematik #trigonometri #sinüsteoremi #mufithocailematematik #antalya"
     },
     {
-      "order": 64,
+      "order": 65,
       "filename": "skaler_carpim_final.mp4",
       "title": "Vektörlerde Skaler (İç) Çarpım Gerçekte Neyi Ölçer?",
       "topic": "Vektörler ve Analitik Geometri",
@@ -581,7 +590,7 @@
       "hashtags": "#matematik #vektörler #analitikgeometri #mufithocailematematik #antalya"
     },
     {
-      "order": 65,
+      "order": 66,
       "filename": "canli_matematik_final.mp4",
       "title": "Matematik Ezberlemek Değil, Düzeni Görebilmektir! (3-4-5 Üçgeni)",
       "topic": "Geometri",
@@ -590,7 +599,7 @@
       "hashtags": "#matematik #geometri #görselmatematik #mufithocailematematik #antalya"
     },
     {
-      "order": 66,
+      "order": 67,
       "filename": "cemberde_kuvvet_final.mp4",
       "title": "Çemberde Kuvvet Teoremi: Teğet ve Kesenin Gizli Oranı",
       "topic": "Geometri",
