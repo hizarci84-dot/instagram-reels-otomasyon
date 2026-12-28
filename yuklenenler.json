@@ -52,7 +52,8 @@
     "kiyi_seridi_paradoksu_mufit.mp4",
     "benford_yasasi_mufit.mp4",
     "tuylu_top_teoremi_mufit.mp4",
-    "hilbert_sonsuz_otel_mufit.mp4"
+    "hilbert_sonsuz_otel_mufit.mp4",
+    "kardiyoit_carpim_tablosu_mufit.mp4"
   ],
   "history": [
     {
@@ -578,6 +579,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-27",
       "uploaded_at": "2026-12-27T18:06:02.639194+03:00"
+    },
+    {
+      "filename": "kardiyoit_carpim_tablosu_mufit.mp4",
+      "title": "Kahve Fincanındaki Gizli Çarpım Tablosu! (Kardiyoit, Işık Kaustiği ve Mandelbrot'un Kalbi)",
+      "media_id": "18129702734068767",
+      "permalink": "https://www.instagram.com/reel/DhgafzGA4Tk/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-28",
+      "uploaded_at": "2026-12-28T23:58:54.244568+03:00"
     }
   ]
 }
