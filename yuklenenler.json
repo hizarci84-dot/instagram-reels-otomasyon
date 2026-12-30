@@ -54,7 +54,8 @@
     "tuylu_top_teoremi_mufit.mp4",
     "hilbert_sonsuz_otel_mufit.mp4",
     "kardiyoit_carpim_tablosu_mufit.mp4",
-    "tusi_cifti_duz_cizgi_mufit.mp4"
+    "tusi_cifti_duz_cizgi_mufit.mp4",
+    "buffon_ignesi_pi_mufit.mp4"
   ],
   "history": [
     {
@@ -600,6 +601,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-29",
       "uploaded_at": "2026-12-29T18:03:27.593052+03:00"
+    },
+    {
+      "filename": "buffon_ignesi_pi_mufit.mp4",
+      "title": "Yere Rastgele Kibrit Atarak Pi Sayısını (3,14159...) Bulabilir misiniz? (Buffon'un İğnesi!)",
+      "media_id": "17999699415116807",
+      "permalink": "https://www.instagram.com/reel/Dhk7trOgJ_3/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-30",
+      "uploaded_at": "2026-12-30T18:06:12.538616+03:00"
     }
   ]
 }
