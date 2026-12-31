@@ -55,7 +55,8 @@
     "hilbert_sonsuz_otel_mufit.mp4",
     "kardiyoit_carpim_tablosu_mufit.mp4",
     "tusi_cifti_duz_cizgi_mufit.mp4",
-    "buffon_ignesi_pi_mufit.mp4"
+    "buffon_ignesi_pi_mufit.mp4",
+    "zenon_paradoksu_final.mp4"
   ],
   "history": [
     {
@@ -611,6 +612,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-30",
       "uploaded_at": "2026-12-30T18:06:12.538616+03:00"
+    },
+    {
+      "filename": "zenon_paradoksu_final.mp4",
+      "title": "Zenon Paradoksu: Aşil Kaplumbağayı Neden Geçemez Görünür?",
+      "media_id": "18003016767119609",
+      "permalink": "https://www.instagram.com/reel/Dhnf8CROKnQ/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2026-12-31",
+      "uploaded_at": "2026-12-31T18:01:27.317369+03:00"
     }
   ]
 }
