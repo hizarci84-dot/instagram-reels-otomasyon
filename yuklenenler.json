@@ -56,7 +56,8 @@
     "kardiyoit_carpim_tablosu_mufit.mp4",
     "tusi_cifti_duz_cizgi_mufit.mp4",
     "buffon_ignesi_pi_mufit.mp4",
-    "zenon_paradoksu_final.mp4"
+    "zenon_paradoksu_final.mp4",
+    "ramsey_teoremi_final.mp4"
   ],
   "history": [
     {
@@ -622,6 +623,16 @@
       "location_id": "106078429431815",
       "logical_day": "2026-12-31",
       "uploaded_at": "2026-12-31T18:01:27.317369+03:00"
+    },
+    {
+      "filename": "ramsey_teoremi_final.mp4",
+      "title": "Ramsey Teoremi (Parti Problemi): 6 Kişide Kaçınılmaz Matematik Kuralı!",
+      "media_id": "18044759459895578",
+      "permalink": "https://www.instagram.com/reel/DhqOjsTs478/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2027-01-01",
+      "uploaded_at": "2027-01-01T19:26:49.910618+03:00"
     }
   ]
 }
