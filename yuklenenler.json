@@ -57,7 +57,8 @@
     "tusi_cifti_duz_cizgi_mufit.mp4",
     "buffon_ignesi_pi_mufit.mp4",
     "zenon_paradoksu_final.mp4",
-    "ramsey_teoremi_final.mp4"
+    "ramsey_teoremi_final.mp4",
+    "pascal_final.mp4"
   ],
   "history": [
     {
@@ -633,6 +634,16 @@
       "location_id": "106078429431815",
       "logical_day": "2027-01-01",
       "uploaded_at": "2027-01-01T19:26:49.910618+03:00"
+    },
+    {
+      "filename": "pascal_final.mp4",
+      "title": "Pascal Üçgeninin İçindeki Gizli Desenler ve Sierpinski Fraktalı",
+      "media_id": "18121879016614726",
+      "permalink": "https://www.instagram.com/reel/Dhsp0vftya0/",
+      "location": "Antalya",
+      "location_id": "106078429431815",
+      "logical_day": "2027-01-02",
+      "uploaded_at": "2027-01-02T18:03:38.417429+03:00"
     }
   ]
 }
